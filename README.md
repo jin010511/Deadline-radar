@@ -2,7 +2,8 @@
 
 **Every deadline a student is chasing, on one axis — at the exact instant it closes, checked against who you actually are.**
 
-> **Live:** <https://jin010511.github.io/deadline-radar/> — static page, no build step, no account, no key.
+> **Live:** <https://jin010511.github.io/Deadline-radar/> — static page, no build step, no account, no key.
+> **Demo video:** <https://youtu.be/3kuPV7P9JxU> — 1 min 53 s, English narration.
 > **Code:** this repository. `python3 -m http.server` in the folder is the whole install.
 
 ---

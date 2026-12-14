@@ -24,8 +24,8 @@ What the video shows
 1:15  Saving, the 48-hour collision warning, and the .ics export
 1:40  Adding a scholarship the sources do not carry
 
-Try it: https://jin010511.github.io/deadline-radar/
-Code:  https://github.com/jin010511/deadline-radar
+Try it: https://jin010511.github.io/Deadline-radar/
+Code:  https://github.com/jin010511/Deadline-radar
 
 Built for Syntax Hacks 2026 by Jingyu Kim (solo).
 Data: Devpost public hackathon feed and pages; Grants.gov public API.

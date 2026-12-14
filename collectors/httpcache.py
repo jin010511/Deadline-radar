@@ -22,7 +22,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / "data" / "cache"
-UA = "DeadlineRadar/1.0 (student hackathon project; https://github.com/jin010511/deadline-radar)"
+UA = "DeadlineRadar/1.0 (student hackathon project; https://github.com/jin010511/Deadline-radar)"
 
 # Politeness: one request at a time, with a fixed gap between them.
 _last = [0.0]

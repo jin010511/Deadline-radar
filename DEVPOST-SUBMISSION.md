@@ -6,9 +6,9 @@
 
 **Links**
 
-- Live app: https://jin010511.github.io/deadline-radar/
-- Code: https://github.com/jin010511/deadline-radar
-- Video (public, 1:53): https://youtu.be/________________
+- Live app: https://jin010511.github.io/Deadline-radar/
+- Code: https://github.com/jin010511/Deadline-radar
+- Video (public, 1:53): https://youtu.be/3kuPV7P9JxU
 
 ---
 
@@ -78,7 +78,7 @@ That the hard part of a deadline tool is not the list. It is the trust: showing 
 
 ## Try it in thirty seconds
 
-1. Open https://jin010511.github.io/deadline-radar/ — 104 deadlines are already there.
+1. Open https://jin010511.github.io/Deadline-radar/ — 104 deadlines are already there.
 2. Press **Within 3 days** to see what is actually on fire.
 3. Press **Open to me** and watch the U.S. federal grants drop to *needs a check*.
 4. Star two rows at the top: the collision warning appears.

@@ -203,7 +203,7 @@ INTRO_CARD = """
     <div style="font-size:112px;letter-spacing:-.02em">Deadline Radar</div>
     <div class="rule"></div>
     <div class="sub">Every deadline a student is chasing — on one radar.</div>
-    <div class="mono">Live app + public source: github.com/jin010511/deadline-radar</div>
+    <div class="mono">Live app + public source: github.com/jin010511/Deadline-radar</div>
 """
 
 END_CARD = """
@@ -211,7 +211,7 @@ END_CARD = """
     <div style="font-size:96px;letter-spacing:-.02em">Every deadline.<br>One radar.</div>
     <div class="rule"></div>
     <div class="sub">Hackathons and grants from public sources, your own deadlines alongside them, and a calendar file with the reminders already in it.</div>
-    <div class="mono">Live: jin010511.github.io/deadline-radar · Code: github.com/jin010511/deadline-radar</div>
+    <div class="mono">Live: jin010511.github.io/Deadline-radar · Code: github.com/jin010511/Deadline-radar</div>
 """
 
 
