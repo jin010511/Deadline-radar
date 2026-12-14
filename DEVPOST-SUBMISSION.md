@@ -1,5 +1,7 @@
 # Devpost submission — copy to paste
 
+**Submitted:** 2026-12-14 — https://devpost.com/software/deadline-radar-ojki3z (status: Submitted, editable until 2027-01-17 17:00 EST)
+
 **Project name:** Deadline Radar
 
 **Tagline (≤ 60 chars):** Every student deadline on one radar, to the exact minute.
