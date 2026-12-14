@@ -1,0 +1,5301 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-14T06:07:39+00:00",
+ "timezone": "Asia/Seoul",
+ "sources": [
+  {
+   "id": "devpost",
+   "name": "Devpost",
+   "url": "https://devpost.com/hackathons",
+   "status": "ok",
+   "items": 90,
+   "stats": {
+    "records": 90,
+    "pages_requested": 10,
+    "candidates": 90,
+    "items": 90,
+    "page_failures": 0
+   },
+   "fetched_at": "2026-12-14T06:07:39+00:00"
+  },
+  {
+   "id": "grantsgov",
+   "name": "Grants.gov",
+   "url": "https://www.grants.gov/search-results",
+   "status": "ok",
+   "items": 14,
+   "stats": {
+    "hits": 160,
+    "items": 14,
+    "filtered_not_individual": 20,
+    "duplicates": 2,
+    "detail_failures": 0
+   },
+   "fetched_at": "2026-12-14T06:07:39+00:00"
+  }
+ ],
+ "counts": {
+  "total": 104,
+  "hackathon": 90,
+  "scholarship": 0,
+  "grant": 14,
+  "instant_precision": 53,
+  "day_precision": 51,
+  "closing_within_7_days": 21
+ },
+ "dropped_duplicates": 0,
+ "items": [
+  {
+   "id": "devpost:32133",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Creators AI Winter Challenge",
+   "organizer": "Creators AI",
+   "url": "https://creators-ai-winter-challenge.devpost.com/",
+   "opens": "2026-11-19T00:00:00-05:00",
+   "deadline": "2026-12-14T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 14, 2026 · 17:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 7,
+    "type": "other"
+   },
+   "themes": [
+    "Enterprise",
+    "Fintech",
+    "Productivity"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 308,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32134",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Dev Winter of Creativity",
+   "organizer": "Hackspire AI",
+   "url": "https://devwoc.devpost.com/",
+   "opens": "2026-12-02T00:00:00-05:00",
+   "deadline": "2026-12-14T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 14, 2026 · 17:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 7,
+    "type": "other"
+   },
+   "themes": [
+    "Enterprise",
+    "Low/No Code",
+    "Productivity"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 139,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "grantsgov:361480",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "Collections Stewardship",
+   "organizer": "National Endowment for the Humanities",
+   "url": "https://www.grants.gov/search-results-detail/361480",
+   "opens": "2026-03-11T00:00:00-04:00",
+   "deadline": "2026-12-15T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 15, 2026",
+   "prize": {
+    "amount_usd": 500000,
+    "text": "up to $500,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Humanities"
+   ],
+   "eligibility": {
+    "tags": [
+     "individuals",
+     "unrestricted",
+     "higher_ed"
+    ],
+    "age_min": null,
+    "text": [
+     "Unrestricted",
+     "Private institutions of higher education",
+     "City or township governments",
+     "Native American tribal governments (Federally recognized)",
+     "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+     "County governments",
+     "Individuals",
+     "State governments"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "The National Endowment for the Humanities (NEH) Division of Collections & Infrastructure is accepting applications for Collections Stewardship, a program to advance the preservation and availability of physical and digital collections important for research,…"
+  },
+  {
+   "id": "grantsgov:302271",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "Statistics",
+   "organizer": "U.S. National Science Foundation",
+   "url": "https://www.grants.gov/search-results-detail/302271",
+   "opens": "2018-03-29T00:00:00-04:00",
+   "deadline": "2026-12-15T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 15, 2026",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 0,
+    "type": "none"
+   },
+   "themes": [
+    "Science and Technology and other Research and Development"
+   ],
+   "eligibility": {
+    "tags": [
+     "unrestricted"
+    ],
+    "age_min": null,
+    "text": [
+     "Unrestricted"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "The Statistics Program supports research in statistical theory and methods, including research in statistical methods for applications to any domain of science and engineering. The theory forms the base for statistical science. The methods are used for…"
+  },
+  {
+   "id": "devpost:31083",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "QNX Global Hackathon",
+   "organizer": "QNX",
+   "url": "https://qnx.devpost.com/",
+   "opens": "2026-11-02T00:00:00-05:00",
+   "deadline": "2026-12-15T14:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 15, 2026 · 14:00 EST",
+   "prize": {
+    "amount_usd": 50000,
+    "text": "$50,000",
+    "cash_prizes": 14,
+    "other_prizes": 1,
+    "type": "mixed"
+   },
+   "themes": [
+    "IoT",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "eligibility": {
+    "tags": [],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Specific countries/territories excluded"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran Islamic Republic of, Korea Democratic People's Republic of, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran Islamic Republic of",
+    "Korea Democratic People's Republic of",
+    "Russia"
+   ],
+   "participants": 4965,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32060",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Silicon Valley Buildathon",
+   "organizer": "Silicon Hacks Team",
+   "url": "https://silicon-valley-buildathon.devpost.com/",
+   "opens": "2026-11-08T00:00:00-05:00",
+   "deadline": "2026-12-15T23:45:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 15, 2026 · 23:45 EST",
+   "prize": {
+    "amount_usd": 500,
+    "text": "$500",
+    "cash_prizes": 1,
+    "other_prizes": 9,
+    "type": "mixed"
+   },
+   "themes": [
+    "Open Ended",
+    "Beginner Friendly",
+    "Low/No Code"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 657,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "grantsgov:364098",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "Public Humanities Projects",
+   "organizer": "National Endowment for the Humanities",
+   "url": "https://www.grants.gov/search-results-detail/364098",
+   "opens": "2026-10-16T00:00:00-04:00",
+   "deadline": "2026-12-16T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 16, 2026",
+   "prize": {
+    "amount_usd": 2000000,
+    "text": "up to $2,000,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Humanities"
+   ],
+   "eligibility": {
+    "tags": [
+     "individuals",
+     "unrestricted",
+     "higher_ed"
+    ],
+    "age_min": null,
+    "text": [
+     "Unrestricted",
+     "Private institutions of higher education",
+     "Native American tribal governments (Federally recognized)",
+     "City or township governments",
+     "Public and State controlled institutions of higher education",
+     "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+     "Individuals",
+     "Special district governments"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "The National Endowment for the Humanities (NEH) Division of Lifelong Learning is accepting applications for the Public Humanities Projects program. The purpose of this program is to support projects that bring the ideas and insights of the humanities to life…"
+  },
+  {
+   "id": "devpost:31960",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+   "organizer": "ML Empowerment Foundation",
+   "url": "https://ml-build-challenge-4.devpost.com/",
+   "opens": "2026-11-01T00:00:00-04:00",
+   "deadline": "2026-12-16T02:45:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 16, 2026 · 2:45 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 3,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 591,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32339",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Meltdown Hacks",
+   "organizer": "Markham Hackers",
+   "url": "https://meltdown-hacks.devpost.com/",
+   "opens": "2026-12-10T00:00:00-05:00",
+   "deadline": "2026-12-16T23:45:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 16, 2026 · 23:45 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 3,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Gaming",
+    "Open Ended"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Ages 13 to 18 only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 46,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "grantsgov:361526",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "The Genesis Mission: Transforming Science and Energy with AI",
+   "organizer": "Office of Science",
+   "url": "https://www.grants.gov/search-results-detail/361526",
+   "opens": "2026-03-17T00:00:00-04:00",
+   "deadline": "2026-12-17T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 17, 2026",
+   "prize": {
+    "amount_usd": 16000000,
+    "text": "up to $16,000,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Science and Technology and other Research and Development"
+   ],
+   "eligibility": {
+    "tags": [
+     "unrestricted"
+    ],
+    "age_min": null,
+    "text": [
+     "Unrestricted"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "<p><span style=\"color: black;\">The DOE Office of Science (SC), Office of Critical Minerals and Energy Innovation (CMEI), Office of Environmental Management (EM), Office of Nuclear Energy (NE), Office of Electricity (OE), and Hydrocarbons and Geothermal Office…"
+  },
+  {
+   "id": "devpost:32066",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Arioron Think 2026",
+   "organizer": "Arioron",
+   "url": "https://arioron-think-2026.devpost.com/",
+   "opens": "2026-12-10T00:00:00-05:00",
+   "deadline": "2026-12-17T06:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 17, 2026 · 6:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Education",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 25,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32057",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Ryze Hacks 2026",
+   "organizer": "ryze",
+   "url": "https://ryzehacks.devpost.com/",
+   "opens": "2026-12-10T00:00:00-05:00",
+   "deadline": "2026-12-18T02:45:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 18, 2026 · 2:45 EST",
+   "prize": {
+    "amount_usd": 3260,
+    "text": "$3,260",
+    "cash_prizes": 3,
+    "other_prizes": 11,
+    "type": "mixed"
+   },
+   "themes": [
+    "Education",
+    "Beginner Friendly",
+    "Productivity"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Ages 13 to 22 only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 555,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32265",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Innovate for Impact",
+   "organizer": "GlobalInnovationLeague",
+   "url": "https://innovate-for-impact-32265.devpost.com/",
+   "opens": "2026-11-29T00:00:00-05:00",
+   "deadline": "2026-12-18T03:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 18, 2026 · 3:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 8,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "AR/VR",
+    "Beginner Friendly",
+    "Education"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 211,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31480",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "AI Agents for Founders Challenge — HETIC 2026",
+   "organizer": "HETIC",
+   "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+   "opens": "2026-11-04T00:00:00-05:00",
+   "deadline": "2026-12-18T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 18, 2026 · 17:00 EST",
+   "prize": {
+    "amount_usd": 1000,
+    "text": "$1,000",
+    "cash_prizes": 3,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Low/No Code",
+    "Machine Learning/AI",
+    "Productivity"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "College students only",
+     "Team required: 2 to 4 members",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 880,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32318",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Hack4Service: AcessHack",
+   "organizer": "Hack4Service",
+   "url": "https://hack4service-neurohack.devpost.com/",
+   "opens": "2026-12-07T00:00:00-05:00",
+   "deadline": "2026-12-18T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 18, 2026 · 17:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "$35",
+    "cash_prizes": 3,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Design",
+    "Education",
+    "Health"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 151,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32261",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "STEM For Tomorrow",
+   "organizer": "GlobalInnovationLeague",
+   "url": "https://stem-for-tomorrow.devpost.com/",
+   "opens": "2026-11-30T00:00:00-05:00",
+   "deadline": "2026-12-19T03:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 19, 2026 · 3:00 EST",
+   "prize": {
+    "amount_usd": 100,
+    "text": "$100",
+    "cash_prizes": 7,
+    "other_prizes": 1,
+    "type": "mixed"
+   },
+   "themes": [
+    "AR/VR",
+    "Beginner Friendly",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 334,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32132",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "OVO Hack 48",
+   "organizer": "Ovo Talent",
+   "url": "https://ovo-hack-48.devpost.com/",
+   "opens": "2026-12-18T00:00:00-05:00",
+   "deadline": "2026-12-20T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 20, 2026",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 6,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Productivity"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Team required",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 168,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32218",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Global Perceive Drawing Challenge",
+   "organizer": "Perceive",
+   "url": "https://perceive-drawing-challenge.devpost.com/",
+   "opens": "2026-11-23T00:00:00-05:00",
+   "deadline": "2026-12-20T02:45:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 20, 2026 · 2:45 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "$50",
+    "cash_prizes": 2,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Design",
+    "Music/Art"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 95,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31795",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "AccessED Hacks",
+   "organizer": "AccessEDnpo",
+   "url": "https://accessed-hacks.devpost.com/",
+   "opens": "2026-10-17T00:00:00-04:00",
+   "deadline": "2026-12-20T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 20, 2026 · 17:00 EST",
+   "prize": {
+    "amount_usd": 225,
+    "text": "$225",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Education",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 469,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32161",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Hackstead: Winterfest",
+   "organizer": "Hackstead",
+   "url": "https://hackstead.devpost.com/",
+   "opens": "2026-12-06T00:00:00-05:00",
+   "deadline": "2026-12-20T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 20, 2026 · 17:00 EST",
+   "prize": {
+    "amount_usd": 2930,
+    "text": "$2,930",
+    "cash_prizes": 4,
+    "other_prizes": 2,
+    "type": "mixed"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Ages 13 to 18 only",
+     "Students only",
+     "Team required",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 207,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:30789",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Arbiter Hacks V1",
+   "organizer": "Arbiter",
+   "url": "https://arbiter-hacks-v1.devpost.com/",
+   "opens": "2026-10-20T00:00:00-04:00",
+   "deadline": "2026-12-21T00:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 21, 2026 · :00 EST",
+   "prize": {
+    "amount_usd": 7800,
+    "text": "$7,800",
+    "cash_prizes": 5,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 2317,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "grantsgov:364097",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "OJP FY 2026 Integrity in American Elections Grant Program",
+   "organizer": "Bureau of Justice Assistance",
+   "url": "https://www.grants.gov/search-results-detail/364097",
+   "opens": "2026-10-15T00:00:00-04:00",
+   "deadline": "2026-12-22T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 22, 2026",
+   "prize": {
+    "amount_usd": 5000000,
+    "text": "up to $5,000,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Law, Justice and Legal Services"
+   ],
+   "eligibility": {
+    "tags": [
+     "individuals"
+    ],
+    "age_min": null,
+    "text": [
+     "Other (see eligibility text)",
+     "Native American tribal governments (Federally recognized)",
+     "Special district governments",
+     "County governments",
+     "Individuals",
+     "City or township governments"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "This is a notice of funding opportunity (NOFO) for the OJP FY 2026 Integrity in American Elections Grant Program. This opportunity will support state and local prosecutors and other justice professionals to prevent, investigate, and prosecute criminal…"
+  },
+  {
+   "id": "devpost:31572",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Codegeist 2026: Build with context. Ship with confidence.",
+   "organizer": "Atlassian",
+   "url": "https://codegeist2026.devpost.com/",
+   "opens": "2026-10-27T00:00:00-04:00",
+   "deadline": "2026-12-22T15:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 22, 2026 · 15:00 EST",
+   "prize": {
+    "amount_usd": 120000,
+    "text": "$120,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Machine Learning/AI",
+    "Enterprise",
+    "Productivity"
+   ],
+   "eligibility": {
+    "tags": [],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Specific countries/territories excluded"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "",
+   "excluded_countries": [],
+   "participants": 10295,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32017",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Inceptrix 3.0",
+   "organizer": "Tech Council - Jain Univeristy",
+   "url": "https://inceptrix-hackathon.devpost.com/",
+   "opens": "2026-11-05T00:00:00-05:00",
+   "deadline": "2026-12-24T06:30:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 24, 2026 · 6:30 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 1,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Education",
+    "Web"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "College students only",
+     "Team required: 4 to 5 members",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 169,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32093",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "FRONTIER//26",
+   "organizer": "LoveHack",
+   "url": "https://frontier26.devpost.com/",
+   "opens": "2026-12-04T00:00:00-05:00",
+   "deadline": "2026-12-24T23:45:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 24, 2026 · 23:45 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 7,
+    "type": "other"
+   },
+   "themes": [
+    "Machine Learning/AI",
+    "Beginner Friendly",
+    "Low/No Code"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 369,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:28603",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "MCA 2026 projects",
+   "organizer": "Mizzou Computing Association",
+   "url": "https://mca-2026-projects.devpost.com/",
+   "opens": "2026-02-27T00:00:00-05:00",
+   "deadline": "2026-12-25T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 25, 2026 · 17:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 1,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly"
+   ],
+   "eligibility": {
+    "tags": [
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Mizzou Computing Association members",
+     "Above legal age of majority in country of residence",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 38,
+   "location": "Online",
+   "invite_only": true
+  },
+  {
+   "id": "devpost:31972",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "SLAY HACKS",
+   "organizer": "cite & slayy",
+   "url": "https://slayy-hacks.devpost.com/",
+   "opens": "2026-11-07T00:00:00-05:00",
+   "deadline": "2026-12-25T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 25, 2026 · 17:00 EST",
+   "prize": {
+    "amount_usd": 4500,
+    "text": "$4,500",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 1408,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32369",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Computational Science Challenge",
+   "organizer": "GlobalInnovationLeague",
+   "url": "https://computational-science.devpost.com/",
+   "opens": "2026-12-10T00:00:00-05:00",
+   "deadline": "2026-12-26T03:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 26, 2026 · 3:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 5,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Education",
+    "Low/No Code"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 59,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32370",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Future Materials",
+   "organizer": "GlobalInnovationLeague",
+   "url": "https://future-materials.devpost.com/",
+   "opens": "2026-12-10T00:00:00-05:00",
+   "deadline": "2026-12-26T03:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 26, 2026 · 3:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 5,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Design",
+    "DevOps"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 53,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32337",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "GenomeX: Decoding the Blueprint of Life",
+   "organizer": "GlobalInnovationLeague",
+   "url": "https://genomex.devpost.com/",
+   "opens": "2026-12-05T00:00:00-05:00",
+   "deadline": "2026-12-26T03:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 26, 2026 · 3:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 5,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "AR/VR",
+    "Beginner Friendly",
+    "Education"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 156,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32372",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Smart Infrastructure",
+   "organizer": "GlobalInnovationLeague",
+   "url": "https://smart-infrastructure.devpost.com/",
+   "opens": "2026-12-10T00:00:00-05:00",
+   "deadline": "2026-12-26T03:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 26, 2026 · 3:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 5,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Education",
+    "Low/No Code"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 50,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32334",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "BioDiscovery: Exploring the Science of Life",
+   "organizer": "GlobalInnovationLeague",
+   "url": "https://biodiscovery.devpost.com/",
+   "opens": "2026-12-05T00:00:00-05:00",
+   "deadline": "2026-12-26T15:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 26, 2026 · 15:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 7,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "COVID-19",
+    "Education"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Team required",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 148,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32335",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "NeuroQuest - Exploring the Science of the Mind",
+   "organizer": "GlobalInnovationLeague",
+   "url": "https://neuro-quest.devpost.com/",
+   "opens": "2026-12-05T00:00:00-05:00",
+   "deadline": "2026-12-26T15:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 26, 2026 · 15:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 5,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Databases",
+    "Design"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 165,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31787",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "GenHacks",
+   "organizer": "Shail & Sharaf",
+   "url": "https://genhacks-open.devpost.com/",
+   "opens": "2026-11-01T00:00:00-04:00",
+   "deadline": "2026-12-26T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 26, 2026 · 17:00 EST",
+   "prize": {
+    "amount_usd": 1050,
+    "text": "$1,050",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "IoT",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 1481,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32319",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "ForgeHacks December 2026",
+   "organizer": "ForgeHacks",
+   "url": "https://forgehacks-december-2026.devpost.com/",
+   "opens": "2026-12-20T00:00:00-05:00",
+   "deadline": "2026-12-27T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 27, 2026",
+   "prize": {
+    "amount_usd": 29961,
+    "text": "$29,961",
+    "cash_prizes": 3,
+    "other_prizes": 5,
+    "type": "mixed"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 673,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32284",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Global FinTech Innovation Challenge 2026",
+   "organizer": "GlobalInnovationLeague",
+   "url": "https://global-fintech-2026.devpost.com/",
+   "opens": "2026-12-20T00:00:00-05:00",
+   "deadline": "2026-12-27T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 27, 2026",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 5,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Fintech",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 100,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32285",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "AI for Humanity",
+   "organizer": "GlobalInnovationLeague",
+   "url": "https://ai-for-humanity.devpost.com/",
+   "opens": "2026-12-05T00:00:00-05:00",
+   "deadline": "2026-12-27T03:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 27, 2026 · 3:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 3,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "AR/VR",
+    "Beginner Friendly",
+    "Design"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 191,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32274",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "NeuroAI Hackathon",
+   "organizer": "NeuroAI Initiative",
+   "url": "https://neuroai-hackathon.devpost.com/",
+   "opens": "2026-12-13T00:00:00-05:00",
+   "deadline": "2026-12-27T23:45:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 27, 2026 · 23:45 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "$50",
+    "cash_prizes": 1,
+    "other_prizes": 2,
+    "type": "mixed"
+   },
+   "themes": [
+    "Machine Learning/AI",
+    "Mobile",
+    "Web"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "high_school",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Ages 13 to 18 only",
+     "High school students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 22,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32282",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "UrbanForge: Engineering Tomorrow's Cities",
+   "organizer": "GlobalInnovationLeague",
+   "url": "https://urbanforge.devpost.com/",
+   "opens": "2026-12-01T00:00:00-05:00",
+   "deadline": "2026-12-28T15:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 28, 2026 · 15:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 5,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "AR/VR",
+    "Design",
+    "Education"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 170,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32228",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "ConstructEd 2026",
+   "organizer": "LeapOn",
+   "url": "https://constructed-2026.devpost.com/",
+   "opens": "2026-12-08T00:00:00-05:00",
+   "deadline": "2026-12-29T00:45:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 29, 2026 · :45 EST",
+   "prize": {
+    "amount_usd": 500,
+    "text": "$500",
+    "cash_prizes": 3,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Education",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 227,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:30359",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "CrackleHacks",
+   "organizer": "Hyperlattice",
+   "url": "https://cracklehacks.devpost.com/",
+   "opens": "2026-12-20T00:00:00-05:00",
+   "deadline": "2026-12-30T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 30, 2026",
+   "prize": {
+    "amount_usd": 335,
+    "text": "$335",
+    "cash_prizes": 3,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Education",
+    "Gaming",
+    "Web"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "high_school",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "High school students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 38,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "grantsgov:363419",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+   "organizer": "Health Resources and Services Administration",
+   "url": "https://www.grants.gov/search-results-detail/363419",
+   "opens": "2026-11-30T00:00:00-05:00",
+   "deadline": "2026-12-30T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 30, 2026",
+   "prize": {
+    "amount_usd": 19182000,
+    "text": "up to $19,182,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Health"
+   ],
+   "eligibility": {
+    "tags": [
+     "individuals"
+    ],
+    "age_min": null,
+    "text": [
+     "Individuals",
+     "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+     "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+     "Special district governments",
+     "Public housing authorities/Indian housing authorities",
+     "Native American tribal organizations (other than Federally recognized tribal governments)",
+     "City or township governments",
+     "State governments",
+     "Native American tribal governments (Federally recognized)"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "<p>The FY 2027 Health Center Program Service Area Competition (SAC) funding improves the health of medically underserved communities and populations by providing grants to support the delivery of comprehensive, high-quality preventive and primary health care…"
+  },
+  {
+   "id": "grantsgov:354620",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "Fiscal Year 2024 Flood Mitigation Assistance Swift Current",
+   "organizer": "Department of Homeland Security - FEMA",
+   "url": "https://www.grants.gov/search-results-detail/354620",
+   "opens": "2024-05-30T00:00:00-04:00",
+   "deadline": "2026-12-30T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 30, 2026",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 0,
+    "type": "none"
+   },
+   "themes": [
+    "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)"
+   ],
+   "eligibility": {
+    "tags": [
+     "individuals"
+    ],
+    "age_min": null,
+    "text": [
+     "Other (see eligibility text)",
+     "State governments",
+     "County governments",
+     "Native American tribal governments (Federally recognized)",
+     "Individuals",
+     "Native American tribal organizations (other than Federally recognized tribal governments)"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "<p>FY 2024 FMA Swift Current aims to better align the delivery of FMA flood mitigation funding to the disaster survivor experience. The FMA grant program makes federal funds available to states, U.S. territories, federally recognized Indian/Native American…"
+  },
+  {
+   "id": "grantsgov:352741",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
+   "organizer": "Naval Research Laboratory",
+   "url": "https://www.grants.gov/search-results-detail/352741",
+   "opens": "2024-03-01T00:00:00-05:00",
+   "deadline": "2026-12-30T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 30, 2026",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 0,
+    "type": "none"
+   },
+   "themes": [
+    "Science and Technology and other Research and Development"
+   ],
+   "eligibility": {
+    "tags": [
+     "unrestricted"
+    ],
+    "age_min": null,
+    "text": [
+     "Unrestricted"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "<p>Amendment 0008</p> <p><br></p> <p><span style=\"color: rgb(33, 33, 33);\">The purpose of this amendment is to extend the due date for acceptance of White Papers. All other terms and conditions remain unchanged.</span></p> <p><br></p> <p><span style=\"color:…"
+  },
+  {
+   "id": "devpost:27097",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "evensonarisnord",
+   "organizer": "HoustonHacks2026",
+   "url": "https://evensonarisnord.devpost.com/",
+   "opens": "2026-12-31T00:00:00-05:00",
+   "deadline": "2026-12-31T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 31, 2026",
+   "prize": {
+    "amount_usd": 150,
+    "text": "$150",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Communication",
+    "Databases"
+   ],
+   "eligibility": {
+    "tags": [
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 172,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "grantsgov:362749",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "F26AS00083 Aquatic Invasive Species Grants to Great Lakes States - Fiscal Year 2026 Great Lakes Restoration Initiative",
+   "organizer": "Fish and Wildlife Service",
+   "url": "https://www.grants.gov/search-results-detail/362749",
+   "opens": "2026-06-10T00:00:00-04:00",
+   "deadline": "2026-12-31T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 31, 2026",
+   "prize": {
+    "amount_usd": 600000,
+    "text": "up to $600,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Natural Resources"
+   ],
+   "eligibility": {
+    "tags": [
+     "unrestricted"
+    ],
+    "age_min": null,
+    "text": [
+     "Other (see eligibility text)",
+     "Unrestricted"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "Using appropriations to the Great Lakes Restoration Initiative (GLRI), the U.S. Fish and Wildlife Service (FWS) anticipates providing grants to support implementation of Great Lakes State Aquatic Invasive Species Management Plans (State AIS Plans). State AIS…"
+  },
+  {
+   "id": "grantsgov:362303",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "F26AS00084 Aquatic Invasive Species Grants to Great Lakes Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative",
+   "organizer": "Fish and Wildlife Service",
+   "url": "https://www.grants.gov/search-results-detail/362303",
+   "opens": "2026-05-07T00:00:00-04:00",
+   "deadline": "2026-12-31T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 31, 2026",
+   "prize": {
+    "amount_usd": 100000,
+    "text": "up to $100,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Natural Resources"
+   ],
+   "eligibility": {
+    "tags": [
+     "unrestricted"
+    ],
+    "age_min": null,
+    "text": [
+     "Other (see eligibility text)",
+     "Unrestricted"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "Using appropriations to the Great Lakes Restoration Initiative (GLRI), the U.S. Fish and Wildlife Service (FWS) anticipates providing grants to support development and/or implementation of Great Lakes Tribal Aquatic Invasive Species Management Plans (Tribal…"
+  },
+  {
+   "id": "grantsgov:362498",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "F26AS00085 Aquatic Invasive Species Interjurisdictional Grants to the Great Lakes States and Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative",
+   "organizer": "Fish and Wildlife Service",
+   "url": "https://www.grants.gov/search-results-detail/362498",
+   "opens": "2026-05-20T00:00:00-04:00",
+   "deadline": "2026-12-31T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 31, 2026",
+   "prize": {
+    "amount_usd": 923809,
+    "text": "up to $923,809",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Natural Resources"
+   ],
+   "eligibility": {
+    "tags": [
+     "unrestricted"
+    ],
+    "age_min": null,
+    "text": [
+     "Other (see eligibility text)",
+     "Unrestricted"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "Using appropriations to the Great Lakes Restoration Initiative (GLRI), the U.S. Fish and Wildlife Service (FWS) anticipates providing grants to support implementation of interjurisdictional projects that cut across state and tribal Great Lakes Interstate…"
+  },
+  {
+   "id": "grantsgov:363729",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "SEFSC Bluefin Tuna Research Program",
+   "organizer": "DOC NOAA - ERA Production",
+   "url": "https://www.grants.gov/search-results-detail/363729",
+   "opens": "2026-08-27T00:00:00-04:00",
+   "deadline": "2026-12-31T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 31, 2026",
+   "prize": {
+    "amount_usd": 300000,
+    "text": "up to $300,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Environment",
+    "Science and Technology and other Research and Development"
+   ],
+   "eligibility": {
+    "tags": [
+     "individuals",
+     "unrestricted",
+     "higher_ed"
+    ],
+    "age_min": null,
+    "text": [
+     "Unrestricted",
+     "Other (see eligibility text)",
+     "Native American tribal governments (Federally recognized)",
+     "Private institutions of higher education",
+     "Individuals",
+     "County governments",
+     "Special district governments",
+     "City or township governments",
+     "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+     "State governments",
+     "Private institutions of higher education",
+     "Individuals",
+     "For profit organizations other than small businesses",
+     "Small businesses"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "<p>The objective of the program is to provide a basis for advancing science-based fisheries management for Atlantic bluefin tuna. Such advancement will depend upon improvements in understanding of the fisheries, total abundance, and biology of bluefin tuna,…"
+  },
+  {
+   "id": "devpost:32231",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Zyrelyx Global AI Hackathon",
+   "organizer": "Zyrelyx",
+   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+   "opens": "2026-12-01T00:00:00-05:00",
+   "deadline": "2026-12-31T10:15:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 31, 2026 · 10:15 EST",
+   "prize": {
+    "amount_usd": 15000,
+    "text": "$15,000",
+    "cash_prizes": 3,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Machine Learning/AI",
+    "Open Ended",
+    "Web"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 835,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32267",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Global Open source competition (Elite Coders Winter of Code)",
+   "organizer": "elite coders",
+   "url": "https://ecwoc.devpost.com/",
+   "opens": "2026-11-29T00:00:00-05:00",
+   "deadline": "2026-12-31T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 31, 2026 · 17:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 3,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Low/No Code",
+    "Open Ended"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 74,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32230",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "HackTheFashion Global'26",
+   "organizer": "AI SKILLS LAB KIET",
+   "url": "https://hackthefashion-global-26.devpost.com/",
+   "opens": "2026-12-08T00:00:00-05:00",
+   "deadline": "2026-12-31T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 31, 2026 · 17:00 EST",
+   "prize": {
+    "amount_usd": 5000,
+    "text": "$5,000",
+    "cash_prizes": 3,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "AR/VR",
+    "Beginner Friendly",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 376,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32350",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "CSAI RESEARCH | WINTER 26",
+   "organizer": "Cal Poly San Luis Obispo",
+   "url": "https://csai-research-winter-26.devpost.com/",
+   "opens": "2026-12-08T00:00:00-05:00",
+   "deadline": "2026-12-31T20:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 31, 2026 · 20:00 EST",
+   "prize": {
+    "amount_usd": 1000,
+    "text": "$1,000",
+    "cash_prizes": 1,
+    "other_prizes": 1,
+    "type": "mixed"
+   },
+   "themes": [
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_18+",
+     "students_only",
+     "no_companies"
+    ],
+    "age_min": 18,
+    "text": [
+     "Ages 18+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "US only"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "",
+   "excluded_countries": [],
+   "participants": 30,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31734",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
+   "organizer": "COLORSTACKatFIU",
+   "url": "https://305codefestdec2026.devpost.com/",
+   "opens": "2026-12-01T00:00:00-05:00",
+   "deadline": "2026-12-31T23:45:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "December 31, 2026 · 23:45 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 4,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Cybersecurity",
+    "Education"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 93,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "grantsgov:361080",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "ERDC Broad Agency Announcement",
+   "organizer": "Engineer Research and Development Center",
+   "url": "https://www.grants.gov/search-results-detail/361080",
+   "opens": "2026-01-02T00:00:00-05:00",
+   "deadline": "2027-01-01T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 1, 2027",
+   "prize": {
+    "amount_usd": 999999999,
+    "text": "up to $999,999,999",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Science and Technology and other Research and Development"
+   ],
+   "eligibility": {
+    "tags": [
+     "unrestricted"
+    ],
+    "age_min": null,
+    "text": [
+     "Unrestricted"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "<p>The U.S. Army Corps of Engineers (USACE) Engineer Research and Development Center (ERDC) is issuing this announcement for various research and development topic areas. The ERDC consists of the Coastal and Hydraulics Laboratory (CHL), the Geotechnical and…"
+  },
+  {
+   "id": "devpost:31108",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "InnovArt 2027: Art and Technology Hack Day",
+   "organizer": "Binnovative",
+   "url": "https://innovart2027.devpost.com/",
+   "opens": "2026-08-23T00:00:00-04:00",
+   "deadline": "2027-01-02T12:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "January 2, 2027 · 12:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 14,
+    "type": "other"
+   },
+   "themes": [
+    "Music/Art",
+    "Beginner Friendly",
+    "Open Ended"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 476,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "grantsgov:364134",
+   "source": "grantsgov",
+   "kind": "grant",
+   "title": "Residential Services for Unaccompanied Alien Children",
+   "organizer": "Administration for Children and Families - ORR",
+   "url": "https://www.grants.gov/search-results-detail/364134",
+   "opens": "2026-10-30T00:00:00-04:00",
+   "deadline": "2027-01-04T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 4, 2027",
+   "prize": {
+    "amount_usd": 30000000,
+    "text": "up to $30,000,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Income Security and Social Services"
+   ],
+   "eligibility": {
+    "tags": [
+     "individuals",
+     "unrestricted",
+     "higher_ed"
+    ],
+    "age_min": null,
+    "text": [
+     "Individuals",
+     "Unrestricted",
+     "Unrestricted",
+     "City or township governments",
+     "Private institutions of higher education",
+     "Special district governments",
+     "Public housing authorities/Indian housing authorities",
+     "For profit organizations other than small businesses",
+     "Native American tribal governments (Federally recognized)",
+     "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+     "Small businesses",
+     "Native American tribal organizations (other than Federally recognized tribal governments)",
+     "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+     "Public and State controlled institutions of higher education"
+    ]
+   },
+   "region": "us",
+   "region_note": "U.S. federal program: applicants usually need a U.S. entity or residency. Read the eligibility section before starting.",
+   "participants": null,
+   "location": "United States",
+   "invite_only": false,
+   "summary": "<p>The Residential Services for Unaccompanied Alien Children funding opportunity is intended to support organizations that can provide high-quality, child-centered care that promotes children's safety and well-being. Funded providers must offer services 24…"
+  },
+  {
+   "id": "devpost:32062",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+   "organizer": "CodeTheCure",
+   "url": "https://codethecure-winter-hackathon.devpost.com/",
+   "opens": "2026-12-19T00:00:00-05:00",
+   "deadline": "2027-01-06T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 6, 2027",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 11,
+    "type": "other"
+   },
+   "themes": [
+    "Education",
+    "Health",
+    "Beginner Friendly"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 69,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32320",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Interloop AI Hackathon",
+   "organizer": "Interloop Consulting",
+   "url": "https://interloop-ai-hackathon.devpost.com/",
+   "opens": "2027-01-01T00:00:00-05:00",
+   "deadline": "2027-01-07T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 7, 2027",
+   "prize": {
+    "amount_usd": 65000,
+    "text": "$65,000",
+    "cash_prizes": 2,
+    "other_prizes": 1,
+    "type": "mixed"
+   },
+   "themes": [
+    "Cybersecurity",
+    "E-commerce/Retail",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "College students only",
+     "Team required: 2 to 4 members",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 39,
+   "location": "Gurugram, Delhi NCR (Exact Venue TBA)",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31222",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "checkpoint 1 — games for good",
+   "organizer": "Checkpoint",
+   "url": "https://checkpoint-1.devpost.com/",
+   "opens": "2027-01-08T00:00:00-05:00",
+   "deadline": "2027-01-10T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 10, 2027",
+   "prize": {
+    "amount_usd": 15560,
+    "text": "$15,560",
+    "cash_prizes": 8,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Gaming",
+    "Machine Learning/AI",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Ages 13 to 18 only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 275,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32343",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "AI in Finance: Investing & Financial Decisions",
+   "organizer": "Open Health AI Collective",
+   "url": "https://ai-in-finance-investing.devpost.com/",
+   "opens": "2026-12-10T00:00:00-05:00",
+   "deadline": "2027-01-10T23:45:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "January 10, 2027 · 23:45 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 6,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Fintech",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_14+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 14,
+    "text": [
+     "Ages 14+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 37,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31882",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "CSAIC Hack-AI-Thon",
+   "organizer": "Computer Science and AI Circle @ IISH",
+   "url": "https://csaic-hackaithon.devpost.com/",
+   "opens": "2027-01-08T00:00:00-05:00",
+   "deadline": "2027-01-11T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 11, 2027",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 6,
+    "type": "other"
+   },
+   "themes": [
+    "Education",
+    "Machine Learning/AI",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "high_school",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Ages 13 to 18 only",
+     "High school students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 62,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32026",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Open Agentic Web Challenge",
+   "organizer": "Cognizant",
+   "url": "https://cognizant-agenticweb.devpost.com/",
+   "opens": "2026-11-11T00:00:00-05:00",
+   "deadline": "2027-01-11T11:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "January 11, 2027 · 11:00 EST",
+   "prize": {
+    "amount_usd": 10000,
+    "text": "$10,000",
+    "cash_prizes": 3,
+    "other_prizes": 1,
+    "type": "mixed"
+   },
+   "themes": [
+    "Machine Learning/AI",
+    "Web",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 5743,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31571",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+   "organizer": "Cloud9",
+   "url": "https://cloud9.devpost.com/",
+   "opens": "2026-11-17T00:00:00-05:00",
+   "deadline": "2027-01-12T14:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "January 12, 2027 · 14:00 EST",
+   "prize": {
+    "amount_usd": 25000,
+    "text": "$25,000",
+    "cash_prizes": 7,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Databases",
+    "Gaming",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 3257,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:30764",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Syntax Summit",
+   "organizer": "Student Organization",
+   "url": "https://syntax-summit.devpost.com/",
+   "opens": "2026-07-18T00:00:00-04:00",
+   "deadline": "2027-01-14T07:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "January 14, 2027 · 7:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 6,
+    "type": "other"
+   },
+   "themes": [
+    "DevOps",
+    "Machine Learning/AI",
+    "Robotic Process Automation"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 533,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:30740",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Code for Humanity",
+   "organizer": "nill",
+   "url": "https://code-for-humanity.devpost.com/",
+   "opens": "2026-07-16T00:00:00-04:00",
+   "deadline": "2027-01-15T07:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "January 15, 2027 · 7:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 5,
+    "type": "other"
+   },
+   "themes": [
+    "Education",
+    "Machine Learning/AI",
+    "Web"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 1190,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32081",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "DragonHacks 2027: Fire and Ice",
+   "organizer": "Drexel IEEE",
+   "url": "https://dragonhacks-2027.devpost.com/",
+   "opens": "2027-01-16T00:00:00-05:00",
+   "deadline": "2027-01-17T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 17, 2027",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 7,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "IoT",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "US only"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "",
+   "excluded_countries": [],
+   "participants": 26,
+   "location": "Bossone Research Ctr - Drexel University",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32308",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "FrostByte",
+   "organizer": "FrostByte",
+   "url": "https://frost-byte.devpost.com/",
+   "opens": "2027-01-02T00:00:00-05:00",
+   "deadline": "2027-01-17T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 17, 2027",
+   "prize": {
+    "amount_usd": 73343,
+    "text": "$73,343",
+    "cash_prizes": 15,
+    "other_prizes": 2,
+    "type": "mixed"
+   },
+   "themes": [
+    "Health",
+    "Machine Learning/AI",
+    "Beginner Friendly"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 48,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31141",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "HackStorm 3.0: Sense, Think and Act",
+   "organizer": "HackStorm",
+   "url": "https://hackstorm3.devpost.com/",
+   "opens": "2027-01-15T00:00:00-05:00",
+   "deadline": "2027-01-17T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 17, 2027",
+   "prize": {
+    "amount_usd": 5200,
+    "text": "$5,200",
+    "cash_prizes": 3,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "DevOps",
+    "IoT",
+    "Robotic Process Automation"
+   ],
+   "eligibility": {
+    "tags": [
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 73,
+   "location": "San Francisco, California, USA",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32103",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Syntax Hacks 2026",
+   "organizer": "Syntax Hacks Team",
+   "url": "https://syntax-hacks-2026.devpost.com/",
+   "opens": "2026-12-14T00:00:00-05:00",
+   "deadline": "2027-01-17T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "January 17, 2027 · 17:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 8,
+    "type": "other"
+   },
+   "themes": [
+    "Open Ended"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 401,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:30455",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Cosmo Hacks 2026",
+   "organizer": "Cosmo Hacks",
+   "url": "https://cosmohacks.devpost.com/",
+   "opens": "2026-12-19T00:00:00-05:00",
+   "deadline": "2027-01-18T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 18, 2027",
+   "prize": {
+    "amount_usd": 705,
+    "text": "$705",
+    "cash_prizes": 7,
+    "other_prizes": 31,
+    "type": "mixed"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Education"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 2873,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32071",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "AWS Partnerships re:Imagined - Agents and Automations Hackathon",
+   "organizer": "Amazon",
+   "url": "https://awspartnerautomation.devpost.com/",
+   "opens": "2026-11-18T00:00:00-05:00",
+   "deadline": "2027-01-20T13:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "January 20, 2027 · 13:00 EST",
+   "prize": {
+    "amount_usd": 40000,
+    "text": "$40,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Machine Learning/AI",
+    "Enterprise",
+    "Productivity"
+   ],
+   "eligibility": {
+    "tags": [],
+    "age_min": null,
+    "text": [
+     "AWS Partner employees with active APN membership",
+     "Above legal age of majority in country of residence",
+     "Specific countries/territories excluded"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "",
+   "excluded_countries": [],
+   "participants": 43,
+   "location": "Online",
+   "invite_only": true
+  },
+  {
+   "id": "devpost:29914",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Women in Data 2026",
+   "organizer": "women in data",
+   "url": "https://women-in-data-2026.devpost.com/",
+   "opens": "2027-01-20T00:00:00-05:00",
+   "deadline": "2027-01-23T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 23, 2027",
+   "prize": {
+    "amount_usd": 500,
+    "text": "$500",
+    "cash_prizes": 3,
+    "other_prizes": 1,
+    "type": "mixed"
+   },
+   "themes": [
+    "Education",
+    "Fintech",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "College students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 85,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:28304",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Hoya Hacks 2027",
+   "organizer": "Hoya Hacks",
+   "url": "https://hoya-hacks-2027.devpost.com/",
+   "opens": "2027-01-22T00:00:00-05:00",
+   "deadline": "2027-01-24T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 24, 2027",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 1,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Team required: 2 to 5 members",
+     "Only specific countries/territories included"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Canada",
+   "excluded_countries": [
+    "Canada"
+   ],
+   "participants": 53,
+   "location": "Healey Family Student Center",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32141",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "unihacks",
+   "organizer": "VidOpt LLC",
+   "url": "https://unihacks-youth.devpost.com/",
+   "opens": "2026-11-15T00:00:00-05:00",
+   "deadline": "2027-01-25T17:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "January 25, 2027 · 17:00 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 4,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Education",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Ages 13 to 18 only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 65,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31893",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Twilio Voice AI Hackathon",
+   "organizer": "Twilio",
+   "url": "https://twilio.devpost.com/",
+   "opens": "2026-12-01T00:00:00-05:00",
+   "deadline": "2027-01-25T20:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "January 25, 2027 · 20:00 EST",
+   "prize": {
+    "amount_usd": 30000,
+    "text": "$30,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Machine Learning/AI",
+    "Communication",
+    "Voice skills"
+   ],
+   "eligibility": {
+    "tags": [
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 3827,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:30163",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "H.A.R.D. Hack 2027",
+   "organizer": "HKN (Eta Kappa Nu)",
+   "url": "https://h-a-r-d-hack-2027.devpost.com/",
+   "opens": "2027-01-30T00:00:00-05:00",
+   "deadline": "2027-01-31T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "January 31, 2027",
+   "prize": {
+    "amount_usd": 300,
+    "text": "$300",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Education",
+    "Health"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "College students only",
+     "Team required: 2 to 4 members",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 43,
+   "location": "University of California - Jacobs Hall",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31924",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "HACKRISE'26",
+   "organizer": "Mulearn MBCCET",
+   "url": "https://hackrise-26.devpost.com/",
+   "opens": "2026-11-29T00:00:00-05:00",
+   "deadline": "2027-01-31T06:30:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "January 31, 2027 · 6:30 EST",
+   "prize": {
+    "amount_usd": 1000,
+    "text": "$1,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "DevOps",
+    "Machine Learning/AI",
+    "Web"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "College students only",
+     "Team required: 2 to 3 members",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 98,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31873",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "HackOut! 2027",
+   "organizer": "BranchOut!",
+   "url": "https://hackout-branchout.devpost.com/",
+   "opens": "2026-11-03T00:00:00-05:00",
+   "deadline": "2027-02-01T00:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "February 1, 2027 · :00 EST",
+   "prize": {
+    "amount_usd": 3000,
+    "text": "$3,000",
+    "cash_prizes": 7,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Quantum",
+    "Beginner Friendly",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "high_school",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Ages 13 to 18 only",
+     "High school students only",
+     "Team required: 2 to 4 members",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 317,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32213",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "SunnyHacks Jan 2027",
+   "organizer": "SunnyHacks",
+   "url": "https://sunnyhacks-jan-2027.devpost.com/",
+   "opens": "2027-01-25T00:00:00-05:00",
+   "deadline": "2027-02-01T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "February 1, 2027",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 9,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Productivity"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 135,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31886",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Build with AI - PICO Space Program",
+   "organizer": "XR Bootcamp",
+   "url": "https://pico-space-program.devpost.com/",
+   "opens": "2026-11-18T00:00:00-05:00",
+   "deadline": "2027-02-01T15:00:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "February 1, 2027 · 15:00 EST",
+   "prize": {
+    "amount_usd": 51000,
+    "text": "$51,000",
+    "cash_prizes": 19,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "AR/VR",
+    "Machine Learning/AI",
+    "Web"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_18+",
+     "worldwide"
+    ],
+    "age_min": 18,
+    "text": [
+     "Ages 18+ only",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 1096,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:30340",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "HackTitan",
+   "organizer": "IWU",
+   "url": "https://hacktitan.devpost.com/",
+   "opens": "2027-02-02T00:00:00-05:00",
+   "deadline": "2027-02-04T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "February 4, 2027",
+   "prize": {
+    "amount_usd": 10000,
+    "text": "$10,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Databases",
+    "DevOps"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 309,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31681",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Decisions Modeling for Greater Philadelphia",
+   "organizer": "Pennovation Works",
+   "url": "https://tbd-hackathon.devpost.com/",
+   "opens": "2027-02-06T00:00:00-05:00",
+   "deadline": "2027-02-06T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "February 6, 2027",
+   "prize": {
+    "amount_usd": 100,
+    "text": "$100",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Machine Learning/AI",
+    "Web",
+    "Enterprise"
+   ],
+   "eligibility": {
+    "tags": [
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 36,
+   "location": "Pennovation Works",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:30463",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "DeveloperWeek 2027 Hackathon",
+   "organizer": "DevNetwork",
+   "url": "https://developerweek-2027-hackathon.devpost.com/",
+   "opens": "2027-01-25T00:00:00-05:00",
+   "deadline": "2027-02-11T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "February 11, 2027",
+   "prize": {
+    "amount_usd": 11000,
+    "text": "$11,000",
+    "cash_prizes": 9,
+    "other_prizes": 1,
+    "type": "mixed"
+   },
+   "themes": [
+    "Enterprise",
+    "IoT",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 691,
+   "location": "Santa Clara Convention Center + Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32255",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "BurHacks - AI For The Little Things",
+   "organizer": "BurHacks",
+   "url": "https://burhacks.devpost.com/",
+   "opens": "2027-02-05T00:00:00-05:00",
+   "deadline": "2027-02-12T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "February 12, 2027",
+   "prize": {
+    "amount_usd": 2090,
+    "text": "$2,090",
+    "cash_prizes": 4,
+    "other_prizes": 2,
+    "type": "mixed"
+   },
+   "themes": [
+    "AR/VR",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 49,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31641",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "AGENTRA 2K26",
+   "organizer": "Innovation Hacks",
+   "url": "https://agentra-2k26.devpost.com/",
+   "opens": "2026-12-04T00:00:00-05:00",
+   "deadline": "2027-02-12T12:30:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "February 12, 2027 · 12:30 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 3,
+    "type": "other"
+   },
+   "themes": [
+    "Machine Learning/AI",
+    "Open Ended",
+    "Productivity"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 47,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31827",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "AI for Human Impact",
+   "organizer": "AI for Human Impact",
+   "url": "https://aiforhumanimpact.devpost.com/",
+   "opens": "2027-02-06T00:00:00-05:00",
+   "deadline": "2027-02-13T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "February 13, 2027",
+   "prize": {
+    "amount_usd": 10200,
+    "text": "$10,200",
+    "cash_prizes": 16,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "high_school",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Ages 13 to 19 only",
+     "High school students only",
+     "Team required: 2 to 4 members",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 118,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31612",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "NTU Beyond Binary Techathon 2027",
+   "organizer": "NTU Women In Tech",
+   "url": "https://ntu-beyond-binary-2027.devpost.com/",
+   "opens": "2027-02-09T00:00:00-05:00",
+   "deadline": "2027-02-13T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "February 13, 2027",
+   "prize": {
+    "amount_usd": 10000,
+    "text": "$10,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "College students only",
+     "Team required: 2 to 5 members",
+     "Only specific countries/territories included"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Singapore",
+   "excluded_countries": [
+    "Singapore"
+   ],
+   "participants": 32,
+   "location": "Singapore",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31905",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Teens in AI Global Challenge 2027",
+   "organizer": "Teens in AI",
+   "url": "https://teens-in-ai.devpost.com/",
+   "opens": "2026-11-15T00:00:00-05:00",
+   "deadline": "2027-02-15T13:45:00-05:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "February 15, 2027 · 13:45 EST",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 10,
+    "type": "other"
+   },
+   "themes": [
+    "Databases",
+    "Web",
+    "Beginner Friendly"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 413,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:30110",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "MEGA Hackathon 2027",
+   "organizer": "MegaHackathonLeague",
+   "url": "https://megahackathon-27.devpost.com/",
+   "opens": "2027-02-14T00:00:00-05:00",
+   "deadline": "2027-02-21T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "February 21, 2027",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 1,
+    "type": "other"
+   },
+   "themes": [
+    "COVID-19",
+    "Health",
+    "Beginner Friendly"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 29,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32166",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Launchly Project Sprint",
+   "organizer": "Launchly",
+   "url": "https://launchlyapp.devpost.com/",
+   "opens": "2027-01-27T00:00:00-05:00",
+   "deadline": "2027-02-24T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "February 24, 2027",
+   "prize": {
+    "amount_usd": 1500,
+    "text": "$1,500",
+    "cash_prizes": 2,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 45,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31918",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "HackTCNJ 2027",
+   "organizer": "HackTCNJ",
+   "url": "https://hacktcnj-2027.devpost.com/",
+   "opens": "2027-02-27T00:00:00-05:00",
+   "deadline": "2027-02-28T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "February 28, 2027",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 1,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Cybersecurity",
+    "Design"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_14+",
+     "worldwide"
+    ],
+    "age_min": 14,
+    "text": [
+     "Ages 14+ only",
+     "Team required: 2 to 4 members",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 72,
+   "location": "The College of New Jersey",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31340",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Hook Em Hacks 2027",
+   "organizer": "Hook Em Hacks",
+   "url": "https://hook-em-hacks-2027.devpost.com/",
+   "opens": "2027-02-27T00:00:00-05:00",
+   "deadline": "2027-02-28T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "February 28, 2027",
+   "prize": {
+    "amount_usd": 1000,
+    "text": "$1,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Open Ended"
+   ],
+   "eligibility": {
+    "tags": [
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 22,
+   "location": "Austin, TX, USA",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31522",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "WiCS Hackathon",
+   "organizer": "MLH",
+   "url": "https://wics-hackathon.devpost.com/",
+   "opens": "2027-02-28T00:00:00-05:00",
+   "deadline": "2027-03-02T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "March 2, 2027",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 1,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Design",
+    "Education"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 24,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:28629",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Tech to Treasure Hackathon",
+   "organizer": "bin to better",
+   "url": "https://techtotreasure.devpost.com/",
+   "opens": "2027-03-03T00:00:00-05:00",
+   "deadline": "2027-03-10T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "March 10, 2027",
+   "prize": {
+    "amount_usd": 450,
+    "text": "$450",
+    "cash_prizes": 3,
+    "other_prizes": 5,
+    "type": "mixed"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Education",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only"
+    ],
+    "age_min": null,
+    "text": [
+     "Ages 13 to 19 only",
+     "Students only",
+     "US only"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "",
+   "excluded_countries": [],
+   "participants": 87,
+   "location": "Tully Community Branch Library",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31535",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Build Beyond Hackathon",
+   "organizer": "OSC",
+   "url": "https://build-beyond.devpost.com/",
+   "opens": "2027-03-01T00:00:00-05:00",
+   "deadline": "2027-03-15T00:00:00-04:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "March 15, 2027",
+   "prize": {
+    "amount_usd": 5000,
+    "text": "$5,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Productivity"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 176,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31800",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes",
+   "organizer": "Global NGO Executive Committee",
+   "url": "https://gnec-hackathon-2027-winter.devpost.com/",
+   "opens": "2027-01-26T00:00:00-05:00",
+   "deadline": "2027-03-26T00:00:00-04:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "March 26, 2027",
+   "prize": {
+    "amount_usd": 700,
+    "text": "$700",
+    "cash_prizes": 3,
+    "other_prizes": 3,
+    "type": "mixed"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Education",
+    "Social Good"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_13+",
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": 13,
+    "text": [
+     "Ages 13+ only",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 135,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31134",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "MACHINE AGE",
+   "organizer": "Paramam",
+   "url": "https://machineage.devpost.com/",
+   "opens": "2027-01-01T00:00:00-05:00",
+   "deadline": "2027-03-31T00:00:00-04:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "March 31, 2027",
+   "prize": {
+    "amount_usd": 10000,
+    "text": "$10,000",
+    "cash_prizes": 3,
+    "other_prizes": 1,
+    "type": "mixed"
+   },
+   "themes": [
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 185,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:30689",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "BearHacks 2027",
+   "organizer": "BearHacks",
+   "url": "https://bearhacks2027.devpost.com/",
+   "opens": "2027-04-23T00:00:00-04:00",
+   "deadline": "2027-04-25T00:00:00-04:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "April 25, 2027",
+   "prize": {
+    "amount_usd": 10000,
+    "text": "$10,000",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Machine Learning/AI",
+    "Mobile",
+    "Web"
+   ],
+   "eligibility": {
+    "tags": [
+     "age_18+",
+     "students_only"
+    ],
+    "age_min": 18,
+    "text": [
+     "Ages 18+ only",
+     "College students only",
+     "Only specific countries/territories included"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Canada",
+   "excluded_countries": [
+    "Canada"
+   ],
+   "participants": 55,
+   "location": "Sheridan College Hazel McCallion Campus",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31722",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "DeveloperWeek New York 2027 Hackathon",
+   "organizer": "DevNetwork",
+   "url": "https://developerweek-new-york-2027.devpost.com/",
+   "opens": "2027-05-31T00:00:00-04:00",
+   "deadline": "2027-06-17T00:00:00-04:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "June 17, 2027",
+   "prize": {
+    "amount_usd": 12500,
+    "text": "$12,500",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "DevOps",
+    "Enterprise",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 70,
+   "location": "Meadowlands Exposition Center + Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:31974",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "PhysTech 2027: Physical Activity and Technology Hack Day",
+   "organizer": "Binnovative",
+   "url": "https://phystech2027.devpost.com/",
+   "opens": "2026-11-04T00:00:00-05:00",
+   "deadline": "2027-06-26T12:00:00-04:00",
+   "precision": "instant",
+   "zone": "America/New_York",
+   "label": "June 26, 2027 · 12:00 EDT",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 12,
+    "type": "other"
+   },
+   "themes": [
+    "Beginner Friendly",
+    "Health",
+    "Open Ended"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "no_companies",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "Students only",
+     "Companies/professional organizations excluded from participation",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 53,
+   "location": "Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:32082",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
+   "organizer": "DevNetwork",
+   "url": "https://devnetwork-api-hackathon-2027.devpost.com/",
+   "opens": "2027-09-03T00:00:00-04:00",
+   "deadline": "2027-09-10T00:00:00-04:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "September 10, 2027",
+   "prize": {
+    "amount_usd": 12500,
+    "text": "$12,500",
+    "cash_prizes": 1,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "IoT",
+    "Low/No Code",
+    "Machine Learning/AI"
+   ],
+   "eligibility": {
+    "tags": [
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 34,
+   "location": "Santa Clara Convention Center and Online",
+   "invite_only": false
+  },
+  {
+   "id": "devpost:29980",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Vibe Code Animated Maps",
+   "organizer": "Mappi Studio",
+   "url": "https://vibecode-animated-maps.devpost.com/",
+   "opens": "2027-12-20T00:00:00-05:00",
+   "deadline": "2027-12-20T00:00:00-05:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "December 20, 2027",
+   "prize": {
+    "amount_usd": null,
+    "text": "",
+    "cash_prizes": 0,
+    "other_prizes": 1,
+    "type": "other"
+   },
+   "themes": [
+    "Design",
+    "Education",
+    "Web"
+   ],
+   "eligibility": {
+    "tags": [
+     "invite_only",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Invite only (limited space)",
+     "Above legal age of majority in country of residence",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 39,
+   "location": "South Plainfield Library",
+   "invite_only": true
+  },
+  {
+   "id": "devpost:29135",
+   "source": "devpost",
+   "kind": "hackathon",
+   "title": "Brewing Codes 4.0",
+   "organizer": "HARD MODE",
+   "url": "https://brewing-codes-4-0.devpost.com/",
+   "opens": "2028-03-12T00:00:00-05:00",
+   "deadline": "2028-03-27T00:00:00-04:00",
+   "precision": "day",
+   "zone": "America/New_York",
+   "label": "March 27, 2028",
+   "prize": {
+    "amount_usd": 100000,
+    "text": "$100,000",
+    "cash_prizes": 3,
+    "other_prizes": 0,
+    "type": "cash"
+   },
+   "themes": [
+    "Low/No Code",
+    "Machine Learning/AI",
+    "Web"
+   ],
+   "eligibility": {
+    "tags": [
+     "students_only",
+     "worldwide"
+    ],
+    "age_min": null,
+    "text": [
+     "Above legal age of majority in country of residence",
+     "College students only",
+     "Team required: 2 to 4 members",
+     "All countries/territories, excluding standard exceptions"
+    ]
+   },
+   "region": "worldwide",
+   "region_note": "Excluded: Brazil, Crimea, Cuba, Iran, North Korea, Quebec, Russia",
+   "excluded_countries": [
+    "Brazil",
+    "Crimea",
+    "Cuba",
+    "Iran",
+    "North Korea",
+    "Quebec",
+    "Russia"
+   ],
+   "participants": 115,
+   "location": "Online",
+   "invite_only": false
+  }
+ ]
+}

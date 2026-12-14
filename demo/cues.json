@@ -1,0 +1,95 @@
+{
+ "cues": [
+  {
+   "text": "December. Three hackathons, two grant calls, one scholarship \u2014 each closing on a different afternoon.",
+   "start": 0.8779087066650391,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 6.384
+  },
+  {
+   "text": "104 live deadlines on one axis, at the exact instant each one closes.",
+   "start": 8.439043283462524,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 5.136
+  },
+  {
+   "text": "90 hackathons from Devpost, 14 grants from Grants.gov, read from each page's own date attribute.",
+   "start": 15.675671815872192,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 6.528
+  },
+  {
+   "text": "Every row is a countdown: red inside three days, amber inside a week.",
+   "start": 24.000837087631226,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 4.752
+  },
+  {
+   "text": "Then the filter that decides whether you may enter at all.",
+   "start": 32.24166464805603,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 3.048
+  },
+  {
+   "text": "Student, age and country, checked against the rules the organizer publishes. 86 are open to this profile.",
+   "start": 37.03637671470642,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 7.08
+  },
+  {
+   "text": "When the page is silent the row says check, not yes. 18 need that look.",
+   "start": 44.60003733634949,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 5.016
+  },
+  {
+   "text": "The drawer shows the reasons, the eligibility text verbatim, and the source.",
+   "start": 52.48674941062927,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 4.728
+  },
+  {
+   "text": "Star the ones you mean to do.",
+   "start": 60.25724387168884,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 1.872
+  },
+  {
+   "text": "Two of them land within forty-eight hours, and the radar says so before you promise three weekends.",
+   "start": 63.989737033843994,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 5.688
+  },
+  {
+   "text": "Export is a real calendar file, with the source link and reminders seven days and two days before.",
+   "start": 70.5610556602478,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 5.928
+  },
+  {
+   "text": "Anything the sources do not carry, you add yourself.",
+   "start": 77.99831342697144,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 3.432
+  },
+  {
+   "text": "It joins the same radar, the same bookmarks, and the same calendar file.",
+   "start": 84.99132061004639,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 4.584
+  },
+  {
+   "text": "51 deadlines publish only a date, so this radar says date only instead of inventing 11:59 p.m.",
+   "start": 91.20146417617798,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 6.984
+  },
+  {
+   "text": "A Python pipeline collects and checks the data, and this page is tested in Chromium: filters, bookmarks, and the calendar file.",
+   "start": 100.03455424308777,
+   "voice": "/workspace/contest-board/projects/syntax-hacks-2026/demo/vo/c00.mp3",
+   "dur": 8.232
+  }
+ ],
+ "duration": 113.34355998039246
+}

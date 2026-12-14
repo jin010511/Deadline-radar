@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deadline Radar — every student deadline, one view</title>
+<meta name="description" content="Hackathons, grants and your own deadlines in one radar: exact closing instants in your timezone, eligibility that tells you when to stop and check, bookmarks, and a calendar export that survives contact with a real week.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2314181c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2306aed4' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='4.5' fill='none' stroke='%2306aed4' stroke-width='1.5' opacity='.6'/%3E%3Ccircle cx='21' cy='11' r='2.6' fill='%23f79009'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#board">Skip to the deadline list</a>
+
+<header class="topbar">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+      <circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".35"/>
+      <circle cx="16" cy="16" r="9" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
+      <circle cx="16" cy="16" r="3.4" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <circle cx="21.6" cy="10.4" r="2.4" fill="#f79009"/>
+      <circle cx="9.8" cy="20.6" r="1.7" fill="#06aed4"/>
+    </svg>
+    <span class="wordmark">Deadline&nbsp;Radar</span>
+  </div>
+  <p class="live" id="live"><span class="dot" aria-hidden="true"></span><span id="liveText">Loading the radar…</span></p>
+  <div class="top-actions">
+    <button class="btn ghost" id="btnAdd" type="button">Add a deadline</button>
+    <button class="btn primary" id="btnExportTop" type="button">Export calendar</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">Syntax Hacks 2026 · solo entry</p>
+    <h1>Every deadline a student is chasing, <em>on one radar.</em></h1>
+    <p class="lede">Hackathons from Devpost and student-eligible grants from Grants.gov, normalized to the exact
+      instant each one closes — shown in your timezone, checked against who you actually are, and exported to the
+      calendar you already look at.</p>
+
+    <dl class="stats" aria-label="At a glance">
+      <div class="stat"><dt><b id="statTotal">—</b> open now</dt><dd id="statTotalNote">waiting for data</dd></div>
+      <div class="stat is-warn"><dt><b id="statWeek">—</b> close in 7 days</dt><dd id="statWeekNote">—</dd></div>
+      <div class="stat is-danger"><dt><b id="statThree">—</b> close in 3 days</dt><dd id="statThreeNote">—</dd></div>
+      <div class="stat"><dt><b id="statSaved">0</b> saved</dt><dd id="statSavedNote">becomes one calendar file</dd></div>
+    </dl>
+
+    <p class="provenance" id="provenance">Reading sources…</p>
+  </section>
+
+  <section class="profile" aria-labelledby="profileTitle">
+    <h2 id="profileTitle">Checking each deadline against</h2>
+    <div class="profile-fields">
+      <label class="check"><input type="checkbox" id="pStudent" checked> I am a student</label>
+      <label class="field">Age <input type="number" id="pAge" value="20" min="13" max="99" inputmode="numeric"></label>
+      <label class="field">Country
+        <select id="pCountry">
+          <option value="KR" selected>South Korea</option>
+          <option value="US">United States</option>
+          <option value="IN">India</option>
+          <option value="GB">United Kingdom</option>
+          <option value="DE">Germany</option>
+          <option value="FR">France</option>
+          <option value="JP">Japan</option>
+          <option value="CN">China</option>
+          <option value="CA">Canada</option>
+          <option value="AU">Australia</option>
+          <option value="NG">Nigeria</option>
+          <option value="KE">Kenya</option>
+          <option value="PK">Pakistan</option>
+          <option value="BD">Bangladesh</option>
+          <option value="ID">Indonesia</option>
+          <option value="PH">Philippines</option>
+          <option value="VN">Vietnam</option>
+          <option value="MX">Mexico</option>
+          <option value="BR">Brazil</option>
+          <option value="RU">Russia</option>
+        </select>
+      </label>
+      <p class="verdict" id="profileVerdict" aria-live="polite">—</p>
+    </div>
+  </section>
+
+  <section class="radar" aria-labelledby="radarTitle">
+    <div class="radar-head">
+      <h2 id="radarTitle">The next eight weeks</h2>
+      <p id="radarHint">One dot per deadline, positioned by the day it closes and sized by the money on offer.
+        Dots you cannot enter are drawn hollow.</p>
+      <div class="legend" aria-hidden="true">
+        <span class="key"><i class="swatch hackathon"></i>Hackathon</span>
+        <span class="key"><i class="swatch grant"></i>Grant</span>
+        <span class="key"><i class="swatch custom"></i>Added by you</span>
+        <span class="key"><i class="ring"></i>Needs a check</span>
+      </div>
+    </div>
+    <div class="plot" id="plot" role="img" aria-label="Timeline of deadlines for the next eight weeks">
+      <svg id="radarSvg"></svg>
+      <div class="tooltip" id="tip" hidden></div>
+    </div>
+  </section>
+
+  <section class="board" id="board" aria-labelledby="boardTitle">
+    <div class="board-head">
+      <h2 id="boardTitle">Deadlines <span class="count" id="resultCount">—</span></h2>
+      <p class="board-sub" id="resultSub">Loading…</p>
+    </div>
+
+    <div class="toolbar" role="search">
+      <div class="searchbox">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.8 12.8L17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <input id="search" type="search" placeholder="Search a title, an organizer, a theme" aria-label="Search deadlines">
+      </div>
+
+      <div class="filter-group kind-group" aria-label="Kind">
+        <span class="group-label">Kind</span>
+        <div class="chips" id="kindChips" data-testid="kind-chips"></div>
+      </div>
+
+      <div class="filter-group match-group" aria-label="Eligibility">
+        <span class="group-label">Eligibility</span>
+        <div class="seg" id="profileFilter" data-testid="profile-filter">
+          <button type="button" data-f="all" class="on">All</button>
+          <button type="button" data-f="open">Open to me</button>
+          <button type="button" data-f="check">Needs a check</button>
+        </div>
+      </div>
+
+      <div class="filter-group prize-group" aria-label="Prize">
+        <span class="group-label">Prize</span>
+        <select id="prizeSel">
+          <option value="any">Any prize</option>
+          <option value="cash">Cash prize</option>
+          <option value="1000">$1,000 or more</option>
+          <option value="10000">$10,000 or more</option>
+          <option value="none">No listed prize</option>
+        </select>
+      </div>
+
+      <div class="filter-group urgency-group" aria-label="Urgency">
+        <span class="group-label">Urgency</span>
+        <div class="chips" id="urgencyChips" data-testid="urgency-chips">
+          <button type="button" data-u="any" class="on">Any time</button>
+          <button type="button" data-u="3">Within 3 days</button>
+          <button type="button" data-u="7">Within 7 days</button>
+          <button type="button" data-u="30">Within 30 days</button>
+        </div>
+      </div>
+
+      <div class="filter-group sort-group" aria-label="Sort">
+        <span class="group-label">Sort</span>
+        <select id="sortSel">
+          <option value="soonest">Closing soonest</option>
+          <option value="prize">Biggest prize</option>
+          <option value="title">Title A–Z</option>
+        </select>
+      </div>
+
+      <button type="button" class="btn chip-toggle" id="btnSaved" aria-pressed="false">
+        ★ Saved only <span class="pill" id="savedCount">0</span>
+      </button>
+    </div>
+
+    <p class="clash" id="clashNote" hidden></p>
+
+    <div class="list-head" aria-hidden="true">
+      <span>Due</span><span>Deadline</span><span>Prize</span><span>Eligibility</span>
+    </div>
+    <ol class="list" id="list"></ol>
+    <div class="empty" id="empty" hidden>
+      <h3>Nothing on the radar for these filters</h3>
+      <p>Loosen one of them — or add the deadline yourself and it joins the same radar, the same bookmarks
+        and the same calendar file.</p>
+      <button class="btn" type="button" id="emptyReset">Clear the filters</button>
+    </div>
+
+    <div class="export-bar">
+      <div>
+        <p class="export-title">Take it with you</p>
+        <p class="export-note" id="exportNote">Exports carry the source link and two reminders (7 days and 2 days before).</p>
+      </div>
+      <div class="export-actions">
+        <button class="btn" type="button" id="btnExportFiltered">Export what I filtered</button>
+        <button class="btn primary" type="button" id="btnExportSaved">Export my saved list</button>
+        <button class="btn ghost" type="button" id="btnSubscribe" title="Copy a calendar feed URL you can subscribe to">Copy feed URL</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><strong>Where the data comes from.</strong> Devpost's public hackathon feed plus each hackathon's own page,
+    and Grants.gov's public search API. The exact closing instant is read from the page's own date attribute when
+    the organizer publishes one; when they publish only a date, this radar says “date only” rather than inventing a
+    time. Anything you add stays in this browser.</p>
+  <p><strong>What this is not.</strong> Not an authority on any deadline. Rules change and pages get edited, so the
+    source link sits on every row. Built by Jingyu Kim for Syntax Hacks 2026.</p>
+</footer>
+
+<aside class="drawer" id="drawer" hidden aria-labelledby="drawerTitle">
+  <div class="drawer-card" role="dialog" aria-modal="true">
+    <button class="icon-btn close" id="drawerClose" type="button" aria-label="Close">✕</button>
+    <div id="drawerBody"></div>
+  </div>
+</aside>
+
+<div class="modal" id="modal" hidden>
+  <form class="modal-card" id="addForm" role="dialog" aria-modal="true" aria-labelledby="addTitle">
+    <h2 id="addTitle">Add a deadline the sources do not carry</h2>
+    <p class="modal-sub">A scholarship, a school competition, a club form. It stays in this browser and exports to the
+      same calendar file with the same reminders.</p>
+    <label class="field wide">What is due<input id="addTitleInput" required maxlength="120" placeholder="e.g. Korean Government Scholarship — embassy track"></label>
+    <div class="row">
+      <label class="field">Date<input id="addDate" type="date" required></label>
+      <label class="field">Time (optional)<input id="addTime" type="time"></label>
+      <label class="field">Kind
+        <select id="addKind">
+          <option value="scholarship">Scholarship</option>
+          <option value="hackathon">Hackathon</option>
+          <option value="grant">Grant</option>
+          <option value="other">Other</option>
+        </select>
+      </label>
+    </div>
+    <label class="field wide">Source link (optional)<input id="addUrl" type="url" placeholder="https://…"></label>
+    <label class="field wide">Note (optional)<input id="addNote" maxlength="160" placeholder="What you still have to submit"></label>
+    <div class="modal-actions">
+      <button class="btn ghost" type="button" id="addCancel">Cancel</button>
+      <button class="btn primary" type="submit">Put it on the radar</button>
+    </div>
+  </form>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="ics.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

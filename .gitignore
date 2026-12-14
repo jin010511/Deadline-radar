@@ -1,0 +1,10 @@
+# fetched pages and API responses — a build artefact, rebuilt by `python3 -m collectors.build`
+data/cache/
+
+# generated while rendering the demo
+demo/raw/
+demo/vo/
+
+__pycache__/
+*.pyc
+.pytest_cache/

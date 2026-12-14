@@ -1,0 +1,1657 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deadline Radar//student deadline calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Deadline Radar — next 30 days
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:devpost:32133@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261214T220000Z
+SUMMARY:Hackathon deadline: Creators AI Winter Challenge
+DESCRIPTION:December 14\, 2026 · 17:00 EST\nEligibility: Above legal age o
+ f majority in country of residence / Students only / Companies/professiona
+ l organizations excluded from participation / All countries/territories\, 
+ excluding standard exceptions\nSource: https://creators-ai-winter-challeng
+ e.devpost.com/\nAdded by Deadline Radar — always confirm the deadline on
+  the source page.
+URL:https://creators-ai-winter-challenge.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Creators AI Winter Challenge
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Creators AI Winter Challenge
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32134@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261214T220000Z
+SUMMARY:Hackathon deadline: Dev Winter of Creativity
+DESCRIPTION:December 14\, 2026 · 17:00 EST\nEligibility: Above legal age o
+ f majority in country of residence / Students only / Companies/professiona
+ l organizations excluded from participation / All countries/territories\, 
+ excluding standard exceptions\nSource: https://devwoc.devpost.com/\nAdded 
+ by Deadline Radar — always confirm the deadline on the source page.
+URL:https://devwoc.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Dev Winter of Creativity
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Dev Winter of Creativity
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:361480@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Grant deadline: Collections Stewardship
+DESCRIPTION:December 15\, 2026\nPrize: up to $500\,000\nEligibility: Unrest
+ ricted / Private institutions of higher education / City or township gover
+ nments / Native American tribal governments (Federally recognized) / Nonpr
+ ofits having a 501(c)(3) status with the IRS\, other than institutions of 
+ higher education / County governments / Individuals / State governments\nS
+ ource: https://www.grants.gov/search-results-detail/361480\nAdded by Deadl
+ ine Radar — always confirm the deadline on the source page.
+URL:https://www.grants.gov/search-results-detail/361480
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Collections Stewardship
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Collections Stewardship
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:302271@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Grant deadline: Statistics
+DESCRIPTION:December 15\, 2026\nEligibility: Unrestricted\nSource: https://
+ www.grants.gov/search-results-detail/302271\nAdded by Deadline Radar — a
+ lways confirm the deadline on the source page.
+URL:https://www.grants.gov/search-results-detail/302271
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Statistics
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Statistics
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:31083@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261215T190000Z
+SUMMARY:Hackathon deadline: QNX Global Hackathon
+DESCRIPTION:December 15\, 2026 · 14:00 EST\nPrize: $50\,000\nEligibility: 
+ Above legal age of majority in country of residence / Specific countries/t
+ erritories excluded\nSource: https://qnx.devpost.com/\nAdded by Deadline R
+ adar — always confirm the deadline on the source page.
+URL:https://qnx.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: QNX Global Hackathon
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: QNX Global Hackathon
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32060@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261216T044500Z
+SUMMARY:Hackathon deadline: Silicon Valley Buildathon
+DESCRIPTION:December 15\, 2026 · 23:45 EST\nPrize: $500\nEligibility: Abov
+ e legal age of majority in country of residence / Students only / Companie
+ s/professional organizations excluded from participation / All countries/t
+ erritories\, excluding standard exceptions\nSource: https://silicon-valley
+ -buildathon.devpost.com/\nAdded by Deadline Radar — always confirm the d
+ eadline on the source page.
+URL:https://silicon-valley-buildathon.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Silicon Valley Buildathon
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Silicon Valley Buildathon
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:364098@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Grant deadline: Public Humanities Projects
+DESCRIPTION:December 16\, 2026\nPrize: up to $2\,000\,000\nEligibility: Unr
+ estricted / Private institutions of higher education / Native American tri
+ bal governments (Federally recognized) / City or township governments / Pu
+ blic and State controlled institutions of higher education / Nonprofits ha
+ ving a 501(c)(3) status with the IRS\, other than institutions of higher e
+ ducation / Individuals / Special district governments\nSource: https://www
+ .grants.gov/search-results-detail/364098\nAdded by Deadline Radar — alwa
+ ys confirm the deadline on the source page.
+URL:https://www.grants.gov/search-results-detail/364098
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Public Humanities Projects
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Public Humanities Projects
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:31960@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261216T074500Z
+SUMMARY:Hackathon deadline: ML Empowerment Build Challenge 4.0 (250K IN PRI
+ ZES!)
+DESCRIPTION:December 16\, 2026 · 2:45 EST\nEligibility: Above legal age of
+  majority in country of residence / Students only / Companies/professional
+  organizations excluded from participation / All countries/territories\, e
+ xcluding standard exceptions\nSource: https://ml-build-challenge-4.devpost
+ .com/\nAdded by Deadline Radar — always confirm the deadline on the sour
+ ce page.
+URL:https://ml-build-challenge-4.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: ML Empowerment Build Challenge 4.0 (250K IN
+  PRIZES!)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: ML Empowerment Build Challenge 4.0 (250K IN
+  PRIZES!)
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32339@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261217T044500Z
+SUMMARY:Hackathon deadline: Meltdown Hacks
+DESCRIPTION:December 16\, 2026 · 23:45 EST\nEligibility: Ages 13 to 18 onl
+ y / Students only / Companies/professional organizations excluded from par
+ ticipation / All countries/territories\, excluding standard exceptions\nSo
+ urce: https://meltdown-hacks.devpost.com/\nAdded by Deadline Radar — alw
+ ays confirm the deadline on the source page.
+URL:https://meltdown-hacks.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Meltdown Hacks
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Meltdown Hacks
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:361526@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Grant deadline: The Genesis Mission: Transforming Science and Energ
+ y with AI
+DESCRIPTION:December 17\, 2026\nPrize: up to $16\,000\,000\nEligibility: Un
+ restricted\nSource: https://www.grants.gov/search-results-detail/361526\nA
+ dded by Deadline Radar — always confirm the deadline on the source page.
+URL:https://www.grants.gov/search-results-detail/361526
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: The Genesis Mission: Transforming Science a
+ nd Energy with AI
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: The Genesis Mission: Transforming Science a
+ nd Energy with AI
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32066@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261217T110000Z
+SUMMARY:Hackathon deadline: Arioron Think 2026
+DESCRIPTION:December 17\, 2026 · 6:00 EST\nEligibility: Above legal age of
+  majority in country of residence / Students only / Companies/professional
+  organizations excluded from participation / All countries/territories\, e
+ xcluding standard exceptions\nSource: https://arioron-think-2026.devpost.c
+ om/\nAdded by Deadline Radar — always confirm the deadline on the source
+  page.
+URL:https://arioron-think-2026.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Arioron Think 2026
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Arioron Think 2026
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32057@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261218T074500Z
+SUMMARY:Hackathon deadline: Ryze Hacks 2026
+DESCRIPTION:December 18\, 2026 · 2:45 EST\nPrize: $3\,260\nEligibility: Ag
+ es 13 to 22 only / Students only / Companies/professional organizations ex
+ cluded from participation / All countries/territories\, excluding standard
+  exceptions\nSource: https://ryzehacks.devpost.com/\nAdded by Deadline Rad
+ ar — always confirm the deadline on the source page.
+URL:https://ryzehacks.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Ryze Hacks 2026
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Ryze Hacks 2026
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32265@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261218T080000Z
+SUMMARY:Hackathon deadline: Innovate for Impact
+DESCRIPTION:December 18\, 2026 · 3:00 EST\nEligibility: Above legal age of
+  majority in country of residence / Students only / Companies/professional
+  organizations excluded from participation / All countries/territories\, e
+ xcluding standard exceptions\nSource: https://innovate-for-impact-32265.de
+ vpost.com/\nAdded by Deadline Radar — always confirm the deadline on the
+  source page.
+URL:https://innovate-for-impact-32265.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Innovate for Impact
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Innovate for Impact
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:31480@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261218T220000Z
+SUMMARY:Hackathon deadline: AI Agents for Founders Challenge — HETIC 2026
+DESCRIPTION:December 18\, 2026 · 17:00 EST\nPrize: $1\,000\nEligibility: A
+ bove legal age of majority in country of residence / College students only
+  / Team required: 2 to 4 members / Companies/professional organizations ex
+ cluded from participation / All countries/territories\, excluding standard
+  exceptions\nSource: https://ai-agents-founders-hetic-26.devpost.com/\nAdd
+ ed by Deadline Radar — always confirm the deadline on the source page.
+URL:https://ai-agents-founders-hetic-26.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: AI Agents for Founders Challenge — HETIC 
+ 2026
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: AI Agents for Founders Challenge — HETIC 
+ 2026
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32318@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261218T220000Z
+SUMMARY:Hackathon deadline: Hack4Service: AcessHack
+DESCRIPTION:December 18\, 2026 · 17:00 EST\nPrize: $35\nEligibility: Ages 
+ 13+ only / Students only / Companies/professional organizations excluded f
+ rom participation / All countries/territories\, excluding standard excepti
+ ons\nSource: https://hack4service-neurohack.devpost.com/\nAdded by Deadlin
+ e Radar — always confirm the deadline on the source page.
+URL:https://hack4service-neurohack.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Hack4Service: AcessHack
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Hack4Service: AcessHack
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32261@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261219T080000Z
+SUMMARY:Hackathon deadline: STEM For Tomorrow
+DESCRIPTION:December 19\, 2026 · 3:00 EST\nPrize: $100\nEligibility: Above
+  legal age of majority in country of residence / Students only / Companies
+ /professional organizations excluded from participation / All countries/te
+ rritories\, excluding standard exceptions\nSource: https://stem-for-tomorr
+ ow.devpost.com/\nAdded by Deadline Radar — always confirm the deadline o
+ n the source page.
+URL:https://stem-for-tomorrow.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: STEM For Tomorrow
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: STEM For Tomorrow
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32132@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Hackathon deadline: OVO Hack 48
+DESCRIPTION:December 20\, 2026\nEligibility: Above legal age of majority in
+  country of residence / Students only / Team required / Companies/professi
+ onal organizations excluded from participation / All countries/territories
+ \, excluding standard exceptions\nSource: https://ovo-hack-48.devpost.com/
+ \nAdded by Deadline Radar — always confirm the deadline on the source pa
+ ge.
+URL:https://ovo-hack-48.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: OVO Hack 48
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: OVO Hack 48
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32218@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261220T074500Z
+SUMMARY:Hackathon deadline: Global Perceive Drawing Challenge
+DESCRIPTION:December 20\, 2026 · 2:45 EST\nPrize: $50\nEligibility: Ages 1
+ 3+ only / Students only / Companies/professional organizations excluded fr
+ om participation / All countries/territories\, excluding standard exceptio
+ ns\nSource: https://perceive-drawing-challenge.devpost.com/\nAdded by Dead
+ line Radar — always confirm the deadline on the source page.
+URL:https://perceive-drawing-challenge.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Global Perceive Drawing Challenge
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Global Perceive Drawing Challenge
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:31795@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261220T220000Z
+SUMMARY:Hackathon deadline: AccessED Hacks
+DESCRIPTION:December 20\, 2026 · 17:00 EST\nPrize: $225\nEligibility: Abov
+ e legal age of majority in country of residence / Students only / Companie
+ s/professional organizations excluded from participation / All countries/t
+ erritories\, excluding standard exceptions\nSource: https://accessed-hacks
+ .devpost.com/\nAdded by Deadline Radar — always confirm the deadline on 
+ the source page.
+URL:https://accessed-hacks.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: AccessED Hacks
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: AccessED Hacks
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32161@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261220T220000Z
+SUMMARY:Hackathon deadline: Hackstead: Winterfest
+DESCRIPTION:December 20\, 2026 · 17:00 EST\nPrize: $2\,930\nEligibility: A
+ ges 13 to 18 only / Students only / Team required / Companies/professional
+  organizations excluded from participation / All countries/territories\, e
+ xcluding standard exceptions\nSource: https://hackstead.devpost.com/\nAdde
+ d by Deadline Radar — always confirm the deadline on the source page.
+URL:https://hackstead.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Hackstead: Winterfest
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Hackstead: Winterfest
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:30789@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261221T050000Z
+SUMMARY:Hackathon deadline: Arbiter Hacks V1
+DESCRIPTION:December 21\, 2026 · :00 EST\nPrize: $7\,800\nEligibility: Age
+ s 13+ only / Students only / Companies/professional organizations excluded
+  from participation / All countries/territories\, excluding standard excep
+ tions\nSource: https://arbiter-hacks-v1.devpost.com/\nAdded by Deadline Ra
+ dar — always confirm the deadline on the source page.
+URL:https://arbiter-hacks-v1.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Arbiter Hacks V1
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Arbiter Hacks V1
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:364097@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Grant deadline: OJP FY 2026 Integrity in American Elections Grant P
+ rogram
+DESCRIPTION:December 22\, 2026\nPrize: up to $5\,000\,000\nEligibility: Oth
+ er (see eligibility text) / Native American tribal governments (Federally 
+ recognized) / Special district governments / County governments / Individu
+ als / City or township governments\nSource: https://www.grants.gov/search-
+ results-detail/364097\nAdded by Deadline Radar — always confirm the dead
+ line on the source page.
+URL:https://www.grants.gov/search-results-detail/364097
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: OJP FY 2026 Integrity in American Elections
+  Grant Program
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: OJP FY 2026 Integrity in American Elections
+  Grant Program
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:31572@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261222T200000Z
+SUMMARY:Hackathon deadline: Codegeist 2026: Build with context. Ship with c
+ onfidence.
+DESCRIPTION:December 22\, 2026 · 15:00 EST\nPrize: $120\,000\nEligibility:
+  Above legal age of majority in country of residence / Specific countries/
+ territories excluded\nSource: https://codegeist2026.devpost.com/\nAdded by
+  Deadline Radar — always confirm the deadline on the source page.
+URL:https://codegeist2026.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Codegeist 2026: Build with context. Ship wi
+ th confidence.
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Codegeist 2026: Build with context. Ship wi
+ th confidence.
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32017@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261224T113000Z
+SUMMARY:Hackathon deadline: Inceptrix 3.0
+DESCRIPTION:December 24\, 2026 · 6:30 EST\nEligibility: Above legal age of
+  majority in country of residence / College students only / Team required:
+  4 to 5 members / Companies/professional organizations excluded from parti
+ cipation / All countries/territories\, excluding standard exceptions\nSour
+ ce: https://inceptrix-hackathon.devpost.com/\nAdded by Deadline Radar — 
+ always confirm the deadline on the source page.
+URL:https://inceptrix-hackathon.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Inceptrix 3.0
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Inceptrix 3.0
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32093@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261225T044500Z
+SUMMARY:Hackathon deadline: FRONTIER//26
+DESCRIPTION:December 24\, 2026 · 23:45 EST\nEligibility: Ages 13+ only / S
+ tudents only / Companies/professional organizations excluded from particip
+ ation / All countries/territories\, excluding standard exceptions\nSource:
+  https://frontier26.devpost.com/\nAdded by Deadline Radar — always confi
+ rm the deadline on the source page.
+URL:https://frontier26.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: FRONTIER//26
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: FRONTIER//26
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:28603@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261225T220000Z
+SUMMARY:Hackathon deadline: MCA 2026 projects
+DESCRIPTION:December 25\, 2026 · 17:00 EST\nEligibility: Mizzou Computing 
+ Association members / Above legal age of majority in country of residence 
+ / All countries/territories\, excluding standard exceptions\nSource: https
+ ://mca-2026-projects.devpost.com/\nAdded by Deadline Radar — always conf
+ irm the deadline on the source page.
+URL:https://mca-2026-projects.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: MCA 2026 projects
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: MCA 2026 projects
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:31972@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261225T220000Z
+SUMMARY:Hackathon deadline: SLAY HACKS
+DESCRIPTION:December 25\, 2026 · 17:00 EST\nPrize: $4\,500\nEligibility: A
+ bove legal age of majority in country of residence / Students only / Compa
+ nies/professional organizations excluded from participation / All countrie
+ s/territories\, excluding standard exceptions\nSource: https://slayy-hacks
+ .devpost.com/\nAdded by Deadline Radar — always confirm the deadline on 
+ the source page.
+URL:https://slayy-hacks.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: SLAY HACKS
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: SLAY HACKS
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32369@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261226T080000Z
+SUMMARY:Hackathon deadline: Computational Science Challenge
+DESCRIPTION:December 26\, 2026 · 3:00 EST\nEligibility: Above legal age of
+  majority in country of residence / Students only / Companies/professional
+  organizations excluded from participation / All countries/territories\, e
+ xcluding standard exceptions\nSource: https://computational-science.devpos
+ t.com/\nAdded by Deadline Radar — always confirm the deadline on the sou
+ rce page.
+URL:https://computational-science.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Computational Science Challenge
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Computational Science Challenge
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32370@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261226T080000Z
+SUMMARY:Hackathon deadline: Future Materials
+DESCRIPTION:December 26\, 2026 · 3:00 EST\nEligibility: Above legal age of
+  majority in country of residence / Students only / Companies/professional
+  organizations excluded from participation / All countries/territories\, e
+ xcluding standard exceptions\nSource: https://future-materials.devpost.com
+ /\nAdded by Deadline Radar — always confirm the deadline on the source p
+ age.
+URL:https://future-materials.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Future Materials
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Future Materials
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32337@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261226T080000Z
+SUMMARY:Hackathon deadline: GenomeX: Decoding the Blueprint of Life
+DESCRIPTION:December 26\, 2026 · 3:00 EST\nEligibility: Above legal age of
+  majority in country of residence / Students only / Companies/professional
+  organizations excluded from participation / All countries/territories\, e
+ xcluding standard exceptions\nSource: https://genomex.devpost.com/\nAdded 
+ by Deadline Radar — always confirm the deadline on the source page.
+URL:https://genomex.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: GenomeX: Decoding the Blueprint of Life
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: GenomeX: Decoding the Blueprint of Life
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32372@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261226T080000Z
+SUMMARY:Hackathon deadline: Smart Infrastructure
+DESCRIPTION:December 26\, 2026 · 3:00 EST\nEligibility: Above legal age of
+  majority in country of residence / Students only / Companies/professional
+  organizations excluded from participation / All countries/territories\, e
+ xcluding standard exceptions\nSource: https://smart-infrastructure.devpost
+ .com/\nAdded by Deadline Radar — always confirm the deadline on the sour
+ ce page.
+URL:https://smart-infrastructure.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Smart Infrastructure
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Smart Infrastructure
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32334@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261226T200000Z
+SUMMARY:Hackathon deadline: BioDiscovery: Exploring the Science of Life
+DESCRIPTION:December 26\, 2026 · 15:00 EST\nEligibility: Above legal age o
+ f majority in country of residence / Students only / Team required / Compa
+ nies/professional organizations excluded from participation / All countrie
+ s/territories\, excluding standard exceptions\nSource: https://biodiscover
+ y.devpost.com/\nAdded by Deadline Radar — always confirm the deadline on
+  the source page.
+URL:https://biodiscovery.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: BioDiscovery: Exploring the Science of Life
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: BioDiscovery: Exploring the Science of Life
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32335@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261226T200000Z
+SUMMARY:Hackathon deadline: NeuroQuest - Exploring the Science of the Mind
+DESCRIPTION:December 26\, 2026 · 15:00 EST\nEligibility: Above legal age o
+ f majority in country of residence / Students only / Companies/professiona
+ l organizations excluded from participation / All countries/territories\, 
+ excluding standard exceptions\nSource: https://neuro-quest.devpost.com/\nA
+ dded by Deadline Radar — always confirm the deadline on the source page.
+URL:https://neuro-quest.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: NeuroQuest - Exploring the Science of the M
+ ind
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: NeuroQuest - Exploring the Science of the M
+ ind
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:31787@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261226T220000Z
+SUMMARY:Hackathon deadline: GenHacks
+DESCRIPTION:December 26\, 2026 · 17:00 EST\nPrize: $1\,050\nEligibility: A
+ ges 13+ only / Students only / Companies/professional organizations exclud
+ ed from participation / All countries/territories\, excluding standard exc
+ eptions\nSource: https://genhacks-open.devpost.com/\nAdded by Deadline Rad
+ ar — always confirm the deadline on the source page.
+URL:https://genhacks-open.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: GenHacks
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: GenHacks
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32319@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Hackathon deadline: ForgeHacks December 2026
+DESCRIPTION:December 27\, 2026\nPrize: $29\,961\nEligibility: Ages 13+ only
+  / Students only / Companies/professional organizations excluded from part
+ icipation / All countries/territories\, excluding standard exceptions\nSou
+ rce: https://forgehacks-december-2026.devpost.com/\nAdded by Deadline Rada
+ r — always confirm the deadline on the source page.
+URL:https://forgehacks-december-2026.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: ForgeHacks December 2026
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: ForgeHacks December 2026
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32284@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Hackathon deadline: Global FinTech Innovation Challenge 2026
+DESCRIPTION:December 27\, 2026\nEligibility: Ages 13+ only / Students only 
+ / Companies/professional organizations excluded from participation / All c
+ ountries/territories\, excluding standard exceptions\nSource: https://glob
+ al-fintech-2026.devpost.com/\nAdded by Deadline Radar — always confirm t
+ he deadline on the source page.
+URL:https://global-fintech-2026.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Global FinTech Innovation Challenge 2026
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Global FinTech Innovation Challenge 2026
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32285@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261227T080000Z
+SUMMARY:Hackathon deadline: AI for Humanity
+DESCRIPTION:December 27\, 2026 · 3:00 EST\nEligibility: Above legal age of
+  majority in country of residence / Students only / Companies/professional
+  organizations excluded from participation / All countries/territories\, e
+ xcluding standard exceptions\nSource: https://ai-for-humanity.devpost.com/
+ \nAdded by Deadline Radar — always confirm the deadline on the source pa
+ ge.
+URL:https://ai-for-humanity.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: AI for Humanity
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: AI for Humanity
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32274@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261228T044500Z
+SUMMARY:Hackathon deadline: NeuroAI Hackathon
+DESCRIPTION:December 27\, 2026 · 23:45 EST\nPrize: $50\nEligibility: Ages 
+ 13 to 18 only / High school students only / Companies/professional organiz
+ ations excluded from participation / All countries/territories\, excluding
+  standard exceptions\nSource: https://neuroai-hackathon.devpost.com/\nAdde
+ d by Deadline Radar — always confirm the deadline on the source page.
+URL:https://neuroai-hackathon.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: NeuroAI Hackathon
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: NeuroAI Hackathon
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32282@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261228T200000Z
+SUMMARY:Hackathon deadline: UrbanForge: Engineering Tomorrow's Cities
+DESCRIPTION:December 28\, 2026 · 15:00 EST\nEligibility: Above legal age o
+ f majority in country of residence / Students only / Companies/professiona
+ l organizations excluded from participation / All countries/territories\, 
+ excluding standard exceptions\nSource: https://urbanforge.devpost.com/\nAd
+ ded by Deadline Radar — always confirm the deadline on the source page.
+URL:https://urbanforge.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: UrbanForge: Engineering Tomorrow's Cities
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: UrbanForge: Engineering Tomorrow's Cities
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32228@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261229T054500Z
+SUMMARY:Hackathon deadline: ConstructEd 2026
+DESCRIPTION:December 29\, 2026 · :45 EST\nPrize: $500\nEligibility: Ages 1
+ 3+ only / Students only / Companies/professional organizations excluded fr
+ om participation / All countries/territories\, excluding standard exceptio
+ ns\nSource: https://constructed-2026.devpost.com/\nAdded by Deadline Radar
+  — always confirm the deadline on the source page.
+URL:https://constructed-2026.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: ConstructEd 2026
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: ConstructEd 2026
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:30359@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Hackathon deadline: CrackleHacks
+DESCRIPTION:December 30\, 2026\nPrize: $335\nEligibility: Ages 13+ only / H
+ igh school students only / Companies/professional organizations excluded f
+ rom participation / All countries/territories\, excluding standard excepti
+ ons\nSource: https://cracklehacks.devpost.com/\nAdded by Deadline Radar 
+ — always confirm the deadline on the source page.
+URL:https://cracklehacks.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: CrackleHacks
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: CrackleHacks
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:363419@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Grant deadline: Fiscal Year (FY) 2027 Service Area Competition (SAC
+ )
+DESCRIPTION:December 30\, 2026\nPrize: up to $19\,182\,000\nEligibility: In
+ dividuals / Nonprofits having a 501(c)(3) status with the IRS\, other than
+  institutions of higher education / Nonprofits that do not have a 501(c)(3
+ ) status with the IRS\, other than institutions of higher education / Spec
+ ial district governments / Public housing authorities/Indian housing autho
+ rities / Native American tribal organizations (other than Federally recogn
+ ized tribal governments) / City or township governments / State government
+ s / Native American tribal governments (Federally recognized)\nSource: htt
+ ps://www.grants.gov/search-results-detail/363419\nAdded by Deadline Radar 
+ — always confirm the deadline on the source page.
+URL:https://www.grants.gov/search-results-detail/363419
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Fiscal Year (FY) 2027 Service Area Competit
+ ion (SAC)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Fiscal Year (FY) 2027 Service Area Competit
+ ion (SAC)
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:354620@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Grant deadline: Fiscal Year 2024 Flood Mitigation Assistance Swift 
+ Current
+DESCRIPTION:December 30\, 2026\nEligibility: Other (see eligibility text) /
+  State governments / County governments / Native American tribal governmen
+ ts (Federally recognized) / Individuals / Native American tribal organizat
+ ions (other than Federally recognized tribal governments)\nSource: https:/
+ /www.grants.gov/search-results-detail/354620\nAdded by Deadline Radar — 
+ always confirm the deadline on the source page.
+URL:https://www.grants.gov/search-results-detail/354620
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Fiscal Year 2024 Flood Mitigation Assistanc
+ e Swift Current
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Fiscal Year 2024 Flood Mitigation Assistanc
+ e Swift Current
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:352741@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Grant deadline: NRL Long Range Broad Agency Announcement (BAA) for 
+ Basic and Applied Research
+DESCRIPTION:December 30\, 2026\nEligibility: Unrestricted\nSource: https://
+ www.grants.gov/search-results-detail/352741\nAdded by Deadline Radar — a
+ lways confirm the deadline on the source page.
+URL:https://www.grants.gov/search-results-detail/352741
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: NRL Long Range Broad Agency Announcement (B
+ AA) for Basic and Applied Research
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: NRL Long Range Broad Agency Announcement (B
+ AA) for Basic and Applied Research
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:27097@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Hackathon deadline: evensonarisnord
+DESCRIPTION:December 31\, 2026\nPrize: $150\nEligibility: Above legal age o
+ f majority in country of residence / All countries/territories\, excluding
+  standard exceptions\nSource: https://evensonarisnord.devpost.com/\nAdded 
+ by Deadline Radar — always confirm the deadline on the source page.
+URL:https://evensonarisnord.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: evensonarisnord
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: evensonarisnord
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:362749@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Grant deadline: F26AS00083 Aquatic Invasive Species Grants to Great
+  Lakes States - Fiscal Year 2026 Great Lakes Restoration Initiative
+DESCRIPTION:December 31\, 2026\nPrize: up to $600\,000\nEligibility: Other 
+ (see eligibility text) / Unrestricted\nSource: https://www.grants.gov/sear
+ ch-results-detail/362749\nAdded by Deadline Radar — always confirm the d
+ eadline on the source page.
+URL:https://www.grants.gov/search-results-detail/362749
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: F26AS00083 Aquatic Invasive Species Grants 
+ to Great Lakes States - Fiscal Year 2026 Great Lakes Restoration Initiativ
+ e
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: F26AS00083 Aquatic Invasive Species Grants 
+ to Great Lakes States - Fiscal Year 2026 Great Lakes Restoration Initiativ
+ e
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:362303@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Grant deadline: F26AS00084 Aquatic Invasive Species Grants to Great
+  Lakes Tribes - Fiscal Year 2026 Great Lakes Restoration Initiative
+DESCRIPTION:December 31\, 2026\nPrize: up to $100\,000\nEligibility: Other 
+ (see eligibility text) / Unrestricted\nSource: https://www.grants.gov/sear
+ ch-results-detail/362303\nAdded by Deadline Radar — always confirm the d
+ eadline on the source page.
+URL:https://www.grants.gov/search-results-detail/362303
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: F26AS00084 Aquatic Invasive Species Grants 
+ to Great Lakes Tribes - Fiscal Year 2026 Great Lakes Restoration Initiativ
+ e
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: F26AS00084 Aquatic Invasive Species Grants 
+ to Great Lakes Tribes - Fiscal Year 2026 Great Lakes Restoration Initiativ
+ e
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:362498@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Grant deadline: F26AS00085 Aquatic Invasive Species Interjurisdicti
+ onal Grants to the Great Lakes States and Tribes - Fiscal Year 2026 Great 
+ Lakes Restoration Initiative
+DESCRIPTION:December 31\, 2026\nPrize: up to $923\,809\nEligibility: Other 
+ (see eligibility text) / Unrestricted\nSource: https://www.grants.gov/sear
+ ch-results-detail/362498\nAdded by Deadline Radar — always confirm the d
+ eadline on the source page.
+URL:https://www.grants.gov/search-results-detail/362498
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: F26AS00085 Aquatic Invasive Species Interju
+ risdictional Grants to the Great Lakes States and Tribes - Fiscal Year 202
+ 6 Great Lakes Restoration Initiative
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: F26AS00085 Aquatic Invasive Species Interju
+ risdictional Grants to the Great Lakes States and Tribes - Fiscal Year 202
+ 6 Great Lakes Restoration Initiative
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:363729@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Grant deadline: SEFSC Bluefin Tuna Research Program
+DESCRIPTION:December 31\, 2026\nPrize: up to $300\,000\nEligibility: Unrest
+ ricted / Other (see eligibility text) / Native American tribal governments
+  (Federally recognized) / Private institutions of higher education / Indiv
+ iduals / County governments / Special district governments / City or towns
+ hip governments / Nonprofits having a 501(c)(3) status with the IRS\, othe
+ r than institutions of higher education / State governments / Private inst
+ itutions of higher education / Individuals / For profit organizations othe
+ r than small businesses / Small businesses\nSource: https://www.grants.gov
+ /search-results-detail/363729\nAdded by Deadline Radar — always confirm 
+ the deadline on the source page.
+URL:https://www.grants.gov/search-results-detail/363729
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: SEFSC Bluefin Tuna Research Program
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: SEFSC Bluefin Tuna Research Program
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32231@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261231T151500Z
+SUMMARY:Hackathon deadline: Zyrelyx Global AI Hackathon
+DESCRIPTION:December 31\, 2026 · 10:15 EST\nPrize: $15\,000\nEligibility: 
+ Above legal age of majority in country of residence / Students only / Comp
+ anies/professional organizations excluded from participation / All countri
+ es/territories\, excluding standard exceptions\nSource: https://zyrelyx-gl
+ obal-ai-hackathon.devpost.com/\nAdded by Deadline Radar — always confirm
+  the deadline on the source page.
+URL:https://zyrelyx-global-ai-hackathon.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Zyrelyx Global AI Hackathon
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Zyrelyx Global AI Hackathon
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32267@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261231T220000Z
+SUMMARY:Hackathon deadline: Global Open source competition (Elite Coders Wi
+ nter of Code)
+DESCRIPTION:December 31\, 2026 · 17:00 EST\nEligibility: Above legal age o
+ f majority in country of residence / Students only / Companies/professiona
+ l organizations excluded from participation / All countries/territories\, 
+ excluding standard exceptions\nSource: https://ecwoc.devpost.com/\nAdded b
+ y Deadline Radar — always confirm the deadline on the source page.
+URL:https://ecwoc.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Global Open source competition (Elite Coder
+ s Winter of Code)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Global Open source competition (Elite Coder
+ s Winter of Code)
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32230@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20261231T220000Z
+SUMMARY:Hackathon deadline: HackTheFashion Global'26
+DESCRIPTION:December 31\, 2026 · 17:00 EST\nPrize: $5\,000\nEligibility: A
+ bove legal age of majority in country of residence / Students only / Compa
+ nies/professional organizations excluded from participation / All countrie
+ s/territories\, excluding standard exceptions\nSource: https://hackthefash
+ ion-global-26.devpost.com/\nAdded by Deadline Radar — always confirm the
+  deadline on the source page.
+URL:https://hackthefashion-global-26.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: HackTheFashion Global'26
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: HackTheFashion Global'26
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32350@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20270101T010000Z
+SUMMARY:Hackathon deadline: CSAI RESEARCH | WINTER 26
+DESCRIPTION:December 31\, 2026 · 20:00 EST\nPrize: $1\,000\nEligibility: A
+ ges 18+ only / Students only / Companies/professional organizations exclud
+ ed from participation / US only\nSource: https://csai-research-winter-26.d
+ evpost.com/\nAdded by Deadline Radar — always confirm the deadline on th
+ e source page.
+URL:https://csai-research-winter-26.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: CSAI RESEARCH | WINTER 26
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: CSAI RESEARCH | WINTER 26
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:31734@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20270101T044500Z
+SUMMARY:Hackathon deadline: 305 CodeFest Edition December 2026 — 305Hacka
+ thons.vercel.app
+DESCRIPTION:December 31\, 2026 · 23:45 EST\nEligibility: Above legal age o
+ f majority in country of residence / Students only / Companies/professiona
+ l organizations excluded from participation / All countries/territories\, 
+ excluding standard exceptions\nSource: https://305codefestdec2026.devpost.
+ com/\nAdded by Deadline Radar — always confirm the deadline on the sourc
+ e page.
+URL:https://305codefestdec2026.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: 305 CodeFest Edition December 2026 — 305H
+ ackathons.vercel.app
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: 305 CodeFest Edition December 2026 — 305H
+ ackathons.vercel.app
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:361080@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Grant deadline: ERDC Broad Agency Announcement
+DESCRIPTION:January 1\, 2027\nPrize: up to $999\,999\,999\nEligibility: Unr
+ estricted\nSource: https://www.grants.gov/search-results-detail/361080\nAd
+ ded by Deadline Radar — always confirm the deadline on the source page.
+URL:https://www.grants.gov/search-results-detail/361080
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: ERDC Broad Agency Announcement
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: ERDC Broad Agency Announcement
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:31108@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20270102T170000Z
+SUMMARY:Hackathon deadline: InnovArt 2027: Art and Technology Hack Day
+DESCRIPTION:January 2\, 2027 · 12:00 EST\nEligibility: Ages 13+ only / Stu
+ dents only / Companies/professional organizations excluded from participat
+ ion / All countries/territories\, excluding standard exceptions\nSource: h
+ ttps://innovart2027.devpost.com/\nAdded by Deadline Radar — always confi
+ rm the deadline on the source page.
+URL:https://innovart2027.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: InnovArt 2027: Art and Technology Hack Day
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: InnovArt 2027: Art and Technology Hack Day
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grantsgov:364134@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Grant deadline: Residential Services for Unaccompanied Alien Childr
+ en
+DESCRIPTION:January 4\, 2027\nPrize: up to $30\,000\,000\nEligibility: Indi
+ viduals / Unrestricted / Unrestricted / City or township governments / Pri
+ vate institutions of higher education / Special district governments / Pub
+ lic housing authorities/Indian housing authorities / For profit organizati
+ ons other than small businesses / Native American tribal governments (Fede
+ rally recognized) / Nonprofits that do not have a 501(c)(3) status with th
+ e IRS\, other than institutions of higher education / Small businesses / N
+ ative American tribal organizations (other than Federally recognized triba
+ l governments) / Nonprofits having a 501(c)(3) status with the IRS\, other
+  than institutions of higher education / Public and State controlled insti
+ tutions of higher education\nSource: https://www.grants.gov/search-results
+ -detail/364134\nAdded by Deadline Radar — always confirm the deadline on
+  the source page.
+URL:https://www.grants.gov/search-results-detail/364134
+CATEGORIES:Grant
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Residential Services for Unaccompanied Alie
+ n Children
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Residential Services for Unaccompanied Alie
+ n Children
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32062@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Hackathon deadline: CodeTheCure Winter Hackathon: Advancing the Fut
+ ure of Oncology
+DESCRIPTION:January 6\, 2027\nEligibility: Ages 13+ only / Students only / 
+ Companies/professional organizations excluded from participation / All cou
+ ntries/territories\, excluding standard exceptions\nSource: https://codeth
+ ecure-winter-hackathon.devpost.com/\nAdded by Deadline Radar — always co
+ nfirm the deadline on the source page.
+URL:https://codethecure-winter-hackathon.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: CodeTheCure Winter Hackathon: Advancing the
+  Future of Oncology
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: CodeTheCure Winter Hackathon: Advancing the
+  Future of Oncology
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32320@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Hackathon deadline: Interloop AI Hackathon
+DESCRIPTION:January 7\, 2027\nPrize: $65\,000\nEligibility: Above legal age
+  of majority in country of residence / College students only / Team requir
+ ed: 2 to 4 members / Companies/professional organizations excluded from pa
+ rticipation / All countries/territories\, excluding standard exceptions\nS
+ ource: https://interloop-ai-hackathon.devpost.com/\nAdded by Deadline Rada
+ r — always confirm the deadline on the source page.
+URL:https://interloop-ai-hackathon.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Interloop AI Hackathon
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Interloop AI Hackathon
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:31222@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Hackathon deadline: checkpoint 1 — games for good
+DESCRIPTION:January 10\, 2027\nPrize: $15\,560\nEligibility: Ages 13 to 18 
+ only / Students only / Companies/professional organizations excluded from 
+ participation / All countries/territories\, excluding standard exceptions\
+ nSource: https://checkpoint-1.devpost.com/\nAdded by Deadline Radar — al
+ ways confirm the deadline on the source page.
+URL:https://checkpoint-1.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: checkpoint 1 — games for good
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: checkpoint 1 — games for good
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32343@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20270111T044500Z
+SUMMARY:Hackathon deadline: AI in Finance: Investing & Financial Decisions
+DESCRIPTION:January 10\, 2027 · 23:45 EST\nEligibility: Ages 14+ only / St
+ udents only / Companies/professional organizations excluded from participa
+ tion / All countries/territories\, excluding standard exceptions\nSource: 
+ https://ai-in-finance-investing.devpost.com/\nAdded by Deadline Radar — 
+ always confirm the deadline on the source page.
+URL:https://ai-in-finance-investing.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: AI in Finance: Investing & Financial Decisi
+ ons
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: AI in Finance: Investing & Financial Decisi
+ ons
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:31882@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Hackathon deadline: CSAIC Hack-AI-Thon
+DESCRIPTION:January 11\, 2027\nEligibility: Ages 13 to 18 only / High schoo
+ l students only / Companies/professional organizations excluded from parti
+ cipation / All countries/territories\, excluding standard exceptions\nSour
+ ce: https://csaic-hackaithon.devpost.com/\nAdded by Deadline Radar — alw
+ ays confirm the deadline on the source page.
+URL:https://csaic-hackaithon.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: CSAIC Hack-AI-Thon
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: CSAIC Hack-AI-Thon
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:32026@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20270111T160000Z
+SUMMARY:Hackathon deadline: Open Agentic Web Challenge
+DESCRIPTION:January 11\, 2027 · 11:00 EST\nPrize: $10\,000\nEligibility: A
+ bove legal age of majority in country of residence / All countries/territo
+ ries\, excluding standard exceptions\nSource: https://cognizant-agenticweb
+ .devpost.com/\nAdded by Deadline Radar — always confirm the deadline on 
+ the source page.
+URL:https://cognizant-agenticweb.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Open Agentic Web Challenge
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Open Agentic Web Challenge
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:devpost:31571@deadline-radar
+DTSTAMP:20261214T060739Z
+DTSTART:20270112T190000Z
+SUMMARY:Hackathon deadline: Cloud9 x JetBrains: Sky's The Limit Hackathon 2
+ 026
+DESCRIPTION:January 12\, 2027 · 14:00 EST\nPrize: $25\,000\nEligibility: A
+ bove legal age of majority in country of residence / All countries/territo
+ ries\, excluding standard exceptions\nSource: https://cloud9.devpost.com/\
+ nAdded by Deadline Radar — always confirm the deadline on the source pag
+ e.
+URL:https://cloud9.devpost.com/
+CATEGORIES:Hackathon
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Cloud9 x JetBrains: Sky's The Limit Hackath
+ on 2026
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 2 days: Cloud9 x JetBrains: Sky's The Limit Hackath
+ on 2026
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
